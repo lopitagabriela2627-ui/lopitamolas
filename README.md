@@ -1,9 +1,11 @@
 # Akuisisi dan Pengelolaan Data Desa Wisata Manggarai Raya
-
-**Tugas UTS – Data Akuisisi dan Manajemen (DAM)**  
-**Nama:** Gabriela Arnaiz Lopita  
-**NIM:** 2501010326  
-**Program Studi:** Informatika – INSTIKI
+## Identitas Mahasiswa & Mata Kuliah
+* Nama: Gabriela Arnaiz Lopita
+* NIM: 2501010326
+* Email: 2501010326@instiki.ac.id
+* Mata Kuliah: Akuisisi dan Manajemen Data (BIFP-243)
+* Dosen Pengampu: Dr. I Gede Totok Suryawan, S.Kom., M.T.
+* Sektor: Pariwisata dan Kebudayaan (Labuan Bajo, Kabupaten Manggarai Barat, NTT)
 
 ## Deskripsi
 
