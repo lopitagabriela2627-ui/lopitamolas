@@ -1,0 +1,99 @@
+{
+  "judul": "Dataset Terintegrasi Desa Wisata Manggarai Raya (Manggarai, Manggarai Timur, Manggarai Barat)",
+  "dibuat": "2026-11-26",
+  "jumlah_baris": 911,
+  "jumlah_kolom": 36,
+  "kolom": [
+    "osm_id",
+    "lat",
+    "lon",
+    "nama",
+    "place",
+    "tourism",
+    "kabupaten",
+    "metode_wilayah",
+    "wikidata",
+    "kategori",
+    "key_kab",
+    "key_desa",
+    "_id",
+    "tahun_awal_sertifikasi",
+    "desa_wisata",
+    "kode_desa_kelurahan",
+    "desa_kelurahan",
+    "kode_kecamatan",
+    "kecamatan",
+    "kode_kabupaten_kota",
+    "kabupaten_kota",
+    "kode_provinsi",
+    "provinsi",
+    "masa_berlaku",
+    "key_kab_kemenpar",
+    "kabupaten_kemenpar",
+    "key_kecamatan",
+    "kode_kemendagri",
+    "kecamatan_wiki",
+    "jumlah_kelurahan",
+    "jumlah_desa",
+    "status",
+    "daftar_desa/kelurahan",
+    "kabupaten_wiki",
+    "key_kab_wiki",
+    "status_desa_wisata_kemenpar"
+  ],
+  "kunci_merge": [
+    "key_kecamatan",
+    "key_desa"
+  ],
+  "sumber": [
+    {
+      "nama": "Kemenparekraf - Desa Wisata Berkelanjutan Tersertifikasi 2025",
+      "url": "https://katalogdata.kemenpar.go.id/dataset/jumlah-desa-wisata-berkelanjutan-tersertifikasi-tahun-2025",
+      "lisensi": "Lisensi mengikuti ketentuan yang tercantum pada portal sumber; periksa halaman dataset sebelum redistribusi.",
+      "md5": "839784cd31adbe1ebb94831cd0cf0def"
+    },
+    {
+      "nama": "OpenStreetMap via Overpass - Manggarai Barat",
+      "url": "https://overpass-api.de/api/interpreter",
+      "lisensi": "ODbL 1.0 (c) OpenStreetMap contributors",
+      "md5": "d0fd9362ee9100078f4b373f90625b58"
+    },
+    {
+      "nama": "OpenStreetMap via Overpass - Manggarai",
+      "url": "https://overpass-api.de/api/interpreter",
+      "lisensi": "ODbL 1.0 (c) OpenStreetMap contributors",
+      "md5": "abf8e24769df4c18699670f7ce4b2d98"
+    },
+    {
+      "nama": "OpenStreetMap via Overpass - Manggarai Timur",
+      "url": "https://overpass-api.de/api/interpreter",
+      "lisensi": "ODbL 1.0 (c) OpenStreetMap contributors",
+      "md5": "28adc5d5754fdbc0a8d65711e2004d74"
+    },
+    {
+      "nama": "robots.txt id.wikipedia.org",
+      "url": "https://id.wikipedia.org/robots.txt",
+      "lisensi": "Bukti izin crawling",
+      "md5": "8dd94bf3d01cbb25e0af4e64c0485433"
+    },
+    {
+      "nama": "Wikipedia ID - Kabupaten Manggarai Barat",
+      "url": "https://id.wikipedia.org/wiki/Kabupaten_Manggarai_Barat",
+      "lisensi": "CC BY-SA 4.0 (Wikipedia)",
+      "md5": "d7b43764a49e70a103ecff31983ae7b3"
+    },
+    {
+      "nama": "Wikipedia ID - Kabupaten Manggarai",
+      "url": "https://id.wikipedia.org/wiki/Kabupaten_Manggarai",
+      "lisensi": "CC BY-SA 4.0 (Wikipedia)",
+      "md5": "e033c9152b2098e6ca30184b6b497f96"
+    },
+    {
+      "nama": "Wikipedia ID - Kabupaten Manggarai Timur",
+      "url": "https://id.wikipedia.org/wiki/Kabupaten_Manggarai_Timur",
+      "lisensi": "CC BY-SA 4.0 (Wikipedia)",
+      "md5": "7a790b0f071d15a696688e96036810f9"
+    }
+  ],
+  "md5_output": "f0053bfcdb997550bd62ff726f53ba48"
+}

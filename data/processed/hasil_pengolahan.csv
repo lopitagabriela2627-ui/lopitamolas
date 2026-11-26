@@ -1,0 +1,912 @@
+﻿osm_id,lat,lon,nama,place,tourism,kabupaten,metode_wilayah,wikidata,kategori,key_kab,key_desa,_id,tahun_awal_sertifikasi,desa_wisata,kode_desa_kelurahan,desa_kelurahan,kode_kecamatan,kecamatan,kode_kabupaten_kota,kabupaten_kota,kode_provinsi,provinsi,masa_berlaku,key_kab_kemenpar,kabupaten_kemenpar,key_kecamatan,kode_kemendagri,kecamatan_wiki,jumlah_kelurahan,jumlah_desa,status,daftar_desa/kelurahan,kabupaten_wiki,key_kab_wiki,status_desa_wisata_kemenpar
+703787171,-8.4825602,119.8804615,Golo Hilltop,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|golo hilltop,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+727766254,-8.492503,119.8777125,Gardena,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|gardena,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+834902092,-8.508675,119.877342,New Bajo,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|new bajo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+931543319,-8.5823,119.8,Pulau Purung,island,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pulau purung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+931543800,-8.6248,119.8062,Pulau Gadung,island,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pulau gadung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1070187399,-8.4679,119.878,Bukit Binongko,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|bukit binongko,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1118552623,-8.6115068,120.4456433,Compang Ruteng,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|compang ruteng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1118552624,-8.6118805,120.4460336,Compang Ruteng,,yes,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|compang ruteng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854768,-8.6062147,120.347281,Pong Leko,village,,Manggarai Barat,bbox,Q24639006,wilayah,manggarai barat,manggarai barat|pong leko,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854770,-8.4575695,120.3413883,Lumut,village,,Manggarai Barat,bbox,Q24597086,wilayah,manggarai barat,manggarai barat|lumut,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854775,-8.5432069,120.4881761,Poco,village,,Manggarai Barat,bbox,Q24638757,wilayah,manggarai barat,manggarai barat|poco,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854776,-8.3677682,120.3670116,Ruis,village,,Manggarai Barat,bbox,Q24639987,wilayah,manggarai barat,manggarai barat|ruis,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854783,-8.7583269,120.3640544,Bea Kondo,village,,Manggarai Barat,bbox,Q24640412,wilayah,manggarai barat,manggarai barat|bea kondo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854788,-8.5077271,120.0631668,Sepang,village,,Manggarai Barat,bbox,Q24578527,wilayah,manggarai barat,manggarai barat|sepang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854792,-8.6783558,120.3838741,Pongkor,village,,Manggarai Barat,bbox,Q24639932,wilayah,manggarai barat,manggarai barat|pongkor,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854795,-8.6319733,120.0967202,Golo Tantong,village,,Manggarai Barat,bbox,Q24599664,wilayah,manggarai barat,manggarai barat|golo tantong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854797,-8.6734091,120.3467211,Jaong,village,,Manggarai Barat,bbox,Q24639931,wilayah,manggarai barat,manggarai barat|jaong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854803,-8.3824648,120.4843595,Liang Deruk,village,,Manggarai Barat,bbox,Q24576183,wilayah,manggarai barat,manggarai barat|liang deruk,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854804,-8.4170333,120.0394175,Batu Tiga,village,,Manggarai Barat,bbox,Q24578533,wilayah,manggarai barat,manggarai barat|batu tiga,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854813,-8.5892121,120.4767447,Golo Mendo,village,,Manggarai Barat,bbox,Q24638766,wilayah,manggarai barat,manggarai barat|golo mendo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854817,-8.5161308,120.2811667,Kolang,village,,Manggarai Barat,bbox,Q24577848,wilayah,manggarai barat,manggarai barat|kolang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854824,-8.5634479,120.4671697,Compang Ndehes,village,,Manggarai Barat,bbox,Q24638763,wilayah,manggarai barat,manggarai barat|compang ndehes,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854833,-8.364827,120.1863055,Nggilat,village,,Manggarai Barat,bbox,Q24577753,wilayah,manggarai barat,manggarai barat|nggilat,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854844,-8.5249055,120.2993229,Pangga,village,,Manggarai Barat,bbox,Q24577857,wilayah,manggarai barat,manggarai barat|pangga,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854853,-8.6361188,120.4281109,P A U,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|p a u,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854856,-8.5718134,119.989862,Pota Wangka,village,,Manggarai Barat,bbox,Q24578512,wilayah,manggarai barat,manggarai barat|pota wangka,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854860,-8.6814255,120.2332889,Pong Majok,village,,Manggarai Barat,bbox,Q24577950,wilayah,manggarai barat,manggarai barat|pong majok,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854870,-8.5193597,120.2343419,Golo Lajang,village,,Manggarai Barat,bbox,Q24577761,wilayah,manggarai barat,manggarai barat|golo lajang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854894,-8.6166669,120.0519832,Kempo,village,,Manggarai Barat,bbox,Q24599531,wilayah,manggarai barat,manggarai barat|kempo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854898,-8.512249,120.3658724,Lawi,village,,Manggarai Barat,bbox,Q24577861,wilayah,manggarai barat,manggarai barat|lawi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854899,-8.4049756,120.341779,Torong Koe,village,,Manggarai Barat,bbox,Q24641123,wilayah,manggarai barat,manggarai barat|torong koe,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854905,-8.6838134,120.3021502,Cireng,village,,Manggarai Barat,bbox,Q24640426,wilayah,manggarai barat,manggarai barat|cireng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854923,-8.6305018,120.4913361,Ranaka,village,,Manggarai Barat,bbox,Q24638769,wilayah,manggarai barat,manggarai barat|ranaka,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854924,-8.8116376,119.7866108,Golo Mori,village,,Manggarai Barat,bbox,Q24578220,wilayah,manggarai barat,manggarai barat|golo mori,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854930,-8.4977324,120.4629269,Gapong,village,,Manggarai Barat,bbox,Q19751804,wilayah,manggarai barat,manggarai barat|gapong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854933,-8.6089552,120.4012878,Poco Likang,village,,Manggarai Barat,bbox,Q24639008,wilayah,manggarai barat,manggarai barat|poco likang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854938,-8.8805526,120.2926844,Nuca Molas,village,,Manggarai Barat,bbox,Q24640439,wilayah,manggarai barat,manggarai barat|nuca molas,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854948,-8.6314313,120.3976152,Cumbi,village,,Manggarai Barat,bbox,Q24638995,wilayah,manggarai barat,manggarai barat|cumbi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854963,-8.7068424,120.1635738,Tangge,village,,Manggarai Barat,bbox,Q24577959,wilayah,manggarai barat,manggarai barat|tangge,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854989,-8.5968809,120.3644509,Wae Belang,village,,Manggarai Barat,bbox,Q24638998,wilayah,manggarai barat,manggarai barat|wae belang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855003,-8.6943935,120.4572221,Lungar,village,,Manggarai Barat,bbox,Q24639936,wilayah,manggarai barat,manggarai barat|lungar,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855006,-8.7300851,120.3584692,Todo,village,,Manggarai Barat,bbox,Q24640392,wilayah,manggarai barat,manggarai barat|todo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855009,-8.5565785,120.2572341,Golo Wedong,village,,Manggarai Barat,bbox,Q24577873,wilayah,manggarai barat,manggarai barat|golo wedong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855013,-8.53992,120.4263786,Golo Ncuang,village,,Manggarai Barat,bbox,Q12484333,wilayah,manggarai barat,manggarai barat|golo ncuang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855028,-8.5553179,120.4750016,Wudi,village,,Manggarai Barat,bbox,Q19749258,wilayah,manggarai barat,manggarai barat|wudi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855054,-8.6386883,120.3277928,Lamba Ketang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lamba ketang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855062,-8.5874708,120.0414236,Golo Ndoal,village,,Manggarai Barat,bbox,Q19726002,wilayah,manggarai barat,manggarai barat|golo ndoal,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855070,-8.7165585,120.2338296,Lalong,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lalong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855071,-8.329471,120.2307899,Lemarang,village,,Manggarai Barat,bbox,Q24641122,wilayah,manggarai barat,manggarai barat|lemarang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855073,-8.666804,120.267524,Wae Kanta,village,,Manggarai Barat,bbox,Q24577944,wilayah,manggarai barat,manggarai barat|wae kanta,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855079,-8.5774874,120.4545834,Bangkajong,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|bangkajong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855087,-8.3524697,120.4468825,Mata Air,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|mata air,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855093,-8.5602391,120.420001,Golo Watu,village,,Manggarai Barat,bbox,Q24638770,wilayah,manggarai barat,manggarai barat|golo watu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855095,-8.5884897,120.3783545,Rai,village,,Manggarai Barat,bbox,Q24639007,wilayah,manggarai barat,manggarai barat|rai,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855108,-8.4951029,119.9967343,Tanjung Boleng,village,,Manggarai Barat,bbox,Q24578515,wilayah,manggarai barat,manggarai barat|tanjung boleng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855113,-8.6284182,120.2374081,Orong,village,,Manggarai Barat,bbox,Q24596074,wilayah,manggarai barat,manggarai barat|orong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855123,-8.5764112,120.4350208,Bangka Kenda,village,,Manggarai Barat,bbox,Q24638765,wilayah,manggarai barat,manggarai barat|bangka kenda,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855128,-8.7435963,120.3302033,Golo Ropong,village,,Manggarai Barat,bbox,Q24640430,wilayah,manggarai barat,manggarai barat|golo ropong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855134,-8.6342771,120.3526479,Bulan,village,,Manggarai Barat,bbox,Q24638999,wilayah,manggarai barat,manggarai barat|bulan,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855137,-8.6650245,120.363076,Golo Lambo,village,,Manggarai Barat,bbox,Q24639945,wilayah,manggarai barat,manggarai barat|golo lambo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855141,-8.3835427,120.4377428,Bajak,village,,Manggarai Barat,bbox,Q24639988,wilayah,manggarai barat,manggarai barat|bajak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855149,-8.6982576,120.3256202,Kole,village,,Manggarai Barat,bbox,Q24640417,wilayah,manggarai barat,manggarai barat|kole,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855156,-8.5632048,119.9029847,Golo Bilas,village,,Manggarai Barat,bbox,Q24578226,wilayah,manggarai barat,manggarai barat|golo bilas,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855158,-8.6277307,120.2692086,Rehak,village,,Manggarai Barat,bbox,Q24596107,wilayah,manggarai barat,manggarai barat|rehak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855160,-8.3472674,120.1336805,Tanjung Pontianak,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|tanjung pontianak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855161,-8.7033058,120.2073806,Kakor,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|kakor,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855179,-8.7064429,120.2611098,Ponto Ara,village,,Manggarai Barat,bbox,Q24577945,wilayah,manggarai barat,manggarai barat|ponto ara,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855184,-8.6189915,119.9006728,Golo Pongkor,village,,Manggarai Barat,bbox,Q24578239,wilayah,manggarai barat,manggarai barat|golo pongkor,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855200,-8.6379753,120.05574,Golo Kempo,village,,Manggarai Barat,bbox,Q24578041,wilayah,manggarai barat,manggarai barat|golo kempo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855214,-8.6325845,120.1903752,Watu Umpu,village,,Manggarai Barat,bbox,Q24596115,wilayah,manggarai barat,manggarai barat|watu umpu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855220,-8.7000196,120.1019201,Wae Wako,village,,Manggarai Barat,bbox,Q24577940,wilayah,manggarai barat,manggarai barat|wae wako,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855222,-8.5737044,120.472736,Golo Cador,village,,Manggarai Barat,bbox,Q24638760,wilayah,manggarai barat,manggarai barat|golo cador,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855232,-8.7276544,120.2044362,Munting,village,,Manggarai Barat,bbox,Q12499576,wilayah,manggarai barat,manggarai barat|munting,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855253,-8.5403042,120.4098894,Liang Bua,village,,Manggarai Barat,bbox,Q24641073,wilayah,manggarai barat,manggarai barat|liang bua,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855260,-8.5252231,120.3844881,B U A R,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|b u a r,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855271,-8.727243,120.3269058,Renda,village,,Manggarai Barat,bbox,Q24640407,wilayah,manggarai barat,manggarai barat|renda,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855272,-8.7847043,119.8048261,Golo Mori,village,,Manggarai Barat,bbox,Q24578220,wilayah,manggarai barat,manggarai barat|golo mori,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855278,-8.5445439,120.4565763,Nenu,village,,Manggarai Barat,bbox,Q19746677,wilayah,manggarai barat,manggarai barat|nenu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855283,-8.3175866,120.3543968,Watu Baur,village,,Manggarai Barat,bbox,Q24639990,wilayah,manggarai barat,manggarai barat|watu baur,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855285,-8.446188,120.2254624,Wontong,village,,Manggarai Barat,bbox,Q24577755,wilayah,manggarai barat,manggarai barat|wontong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855286,-8.6177053,120.0468653,Golo Desat,village,,Manggarai Barat,bbox,Q24599440,wilayah,manggarai barat,manggarai barat|golo desat,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855287,-8.5075089,120.2587666,Golo Lewe,village,,Manggarai Barat,bbox,Q24577863,wilayah,manggarai barat,manggarai barat|golo lewe,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855292,-8.6128284,120.47339,Tenda,village,,Manggarai Barat,bbox,Q12520769,wilayah,manggarai barat,manggarai barat|tenda,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855300,-8.4865924,120.2741263,Tueng,village,,Manggarai Barat,bbox,Q24577864,wilayah,manggarai barat,manggarai barat|tueng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855310,-8.6788265,119.9267056,Golo Sengang,village,,Manggarai Barat,bbox,Q24578073,wilayah,manggarai barat,manggarai barat|golo sengang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855315,-8.5527834,120.4236744,Ranggi,village,,Manggarai Barat,bbox,Q24638762,wilayah,manggarai barat,manggarai barat|ranggi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855317,-8.3636093,120.0303473,Tanjung Pontianak,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|tanjung pontianak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855334,-8.6074536,120.0219307,Wae Lolos,village,,Manggarai Barat,bbox,Q24578070,wilayah,manggarai barat,manggarai barat|wae lolos,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855391,-8.5647132,120.2990113,Compang Suka,village,,Manggarai Barat,bbox,Q24577866,wilayah,manggarai barat,manggarai barat|compang suka,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855403,-8.6025512,120.1375262,Wae Jare,village,,Manggarai Barat,bbox,Q24599602,wilayah,manggarai barat,manggarai barat|wae jare,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855422,-8.4771409,120.4622145,Kentol,village,,Manggarai Barat,bbox,Q19746023,wilayah,manggarai barat,manggarai barat|kentol,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855452,-8.6624593,120.0656598,Nampar Macing,village,,Manggarai Barat,bbox,Q24578051,wilayah,manggarai barat,manggarai barat|nampar macing,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855494,-8.5895123,120.0280357,Golo Damu,village,,Manggarai Barat,bbox,Q19725999,wilayah,manggarai barat,manggarai barat|golo damu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855510,-8.4517728,120.421668,Latung,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|latung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855524,-8.7934177,119.9897818,Nanga Bere,village,,Manggarai Barat,bbox,Q24598381,wilayah,manggarai barat,manggarai barat|nanga bere,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855526,-8.6605883,119.9799058,Golo Ndaring,village,,Manggarai Barat,bbox,Q24578039,wilayah,manggarai barat,manggarai barat|golo ndaring,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855533,-8.7127413,120.4105372,Wewo,village,,Manggarai Barat,bbox,Q24639935,wilayah,manggarai barat,manggarai barat|wewo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855539,-8.6453793,120.3012189,Urang,village,,Manggarai Barat,bbox,Q24641096,wilayah,manggarai barat,manggarai barat|urang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855557,-8.6952269,119.9842237,Sano Nggoang,village,,Manggarai Barat,bbox,Q24578067,wilayah,manggarai barat,manggarai barat|sano nggoang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855570,-8.7247225,120.0012225,Wae Sano,village,,Manggarai Barat,bbox,Q24578058,wilayah,manggarai barat,manggarai barat|wae sano,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855573,-8.778557,120.1466073,Nanga Lili,village,,Manggarai Barat,bbox,Q24598372,wilayah,manggarai barat,manggarai barat|nanga lili,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855575,-8.4495029,120.3645266,Golo Poleng,village,,Manggarai Barat,bbox,Q24597008,wilayah,manggarai barat,manggarai barat|golo poleng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855581,-8.5904579,120.2865777,Benteng Curu,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|benteng curu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855584,-8.5473637,120.427437,Wae Mulu,village,,Manggarai Barat,bbox,Q24638758,wilayah,manggarai barat,manggarai barat|wae mulu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855585,-8.7582538,120.1577851,Nanga Lili,village,,Manggarai Barat,bbox,Q24598372,wilayah,manggarai barat,manggarai barat|nanga lili,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855591,-8.7102793,120.3247398,Lia,village,,Manggarai Barat,bbox,Q24640414,wilayah,manggarai barat,manggarai barat|lia,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855611,-8.6918443,120.2839992,Wae Bangka,village,,Manggarai Barat,bbox,Q24577948,wilayah,manggarai barat,manggarai barat|wae bangka,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855618,-8.5269399,120.4058311,Bangka Ajang,village,,Manggarai Barat,bbox,Q24641072,wilayah,manggarai barat,manggarai barat|bangka ajang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855658,-8.6735716,119.778348,Pasir Panjang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pasir panjang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855664,-8.5936656,120.4643153,Karot,village,,Manggarai Barat,bbox,Q12489686,wilayah,manggarai barat,manggarai barat|karot,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855671,-8.7819458,120.3184538,Terong,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|terong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855680,-8.4875169,120.4127667,Golo Woi,village,,Manggarai Barat,bbox,Q12484338,wilayah,manggarai barat,manggarai barat|golo woi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855682,-8.5895816,119.8432876,Macang Tanggar,village,,Manggarai Barat,bbox,Q24578228,wilayah,manggarai barat,manggarai barat|macang tanggar,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855684,-8.5828881,120.0053962,Tondong Belang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|tondong belang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855695,-8.4982514,120.3923948,Manong,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|manong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855697,-8.4269812,120.2699047,Lante,village,,Manggarai Barat,bbox,Q24641116,wilayah,manggarai barat,manggarai barat|lante,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855700,-8.7749061,120.4144746,Gara,village,,Manggarai Barat,bbox,Q24639949,wilayah,manggarai barat,manggarai barat|gara,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855719,-8.5405585,120.2080429,Compang,village,,Manggarai Barat,bbox,Q24577762,wilayah,manggarai barat,manggarai barat|compang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855739,-8.7334224,120.4326299,Golo Muntas,village,,Manggarai Barat,bbox,Q24639950,wilayah,manggarai barat,manggarai barat|golo muntas,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855752,-8.5510155,120.4847369,Rado,village,,Manggarai Barat,bbox,Q19747396,wilayah,manggarai barat,manggarai barat|rado,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855758,-8.5421938,120.0925466,Mbuit,village,,Manggarai Barat,bbox,Q24578505,wilayah,manggarai barat,manggarai barat|mbuit,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855771,-8.5799103,120.3588541,M E L E R,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|m e l e r,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855777,-8.5042508,120.4260539,Wae Codi,village,,Manggarai Barat,bbox,Q19749181,wilayah,manggarai barat,manggarai barat|wae codi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855795,-8.6602156,119.8393054,Warloka,village,,Manggarai Barat,bbox,Q24578224,wilayah,manggarai barat,manggarai barat|warloka,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855802,-8.4310001,120.1669318,Rokap,village,,Manggarai Barat,bbox,Q24577751,wilayah,manggarai barat,manggarai barat|rokap,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855803,-8.5493585,119.7847163,Pasir Panjang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pasir panjang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855806,-8.460597,120.3231135,Wae Buka,village,,Manggarai Barat,bbox,Q24597062,wilayah,manggarai barat,manggarai barat|wae buka,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855807,-8.7785981,120.2228332,Watu Waja,village,,Manggarai Barat,bbox,Q24598297,wilayah,manggarai barat,manggarai barat|watu waja,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855814,-8.5762372,120.4458604,Ndehes,village,,Manggarai Barat,bbox,Q24638759,wilayah,manggarai barat,manggarai barat|ndehes,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855816,-8.5538799,119.9238425,Watu Langkas,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|watu langkas,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855820,-8.6607127,120.2412163,Pondo,village,,Manggarai Barat,bbox,Q24577954,wilayah,manggarai barat,manggarai barat|pondo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855824,-8.3750041,120.3363949,Kajong,village,,Manggarai Barat,bbox,Q24641115,wilayah,manggarai barat,manggarai barat|kajong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855826,-8.5246048,119.7892607,Pasir Putih,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pasir putih,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855828,-8.4004664,120.1600713,Mbakung,village,,Manggarai Barat,bbox,Q24577752,wilayah,manggarai barat,manggarai barat|mbakung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855846,-8.7172401,120.3337432,Gulung,village,,Manggarai Barat,bbox,Q24640402,wilayah,manggarai barat,manggarai barat|gulung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855848,-8.5718445,120.1851243,Pengka,village,,Manggarai Barat,bbox,Q24596124,wilayah,manggarai barat,manggarai barat|pengka,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855851,-8.4679098,120.2793671,Golo Riwu,village,,Manggarai Barat,bbox,Q24577854,wilayah,manggarai barat,manggarai barat|golo riwu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855864,-8.5482771,120.3180038,Kasong,village,,Manggarai Barat,bbox,Q24597032,wilayah,manggarai barat,manggarai barat|kasong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855872,-8.6643141,120.1767842,Lale,village,,Manggarai Barat,bbox,Q24596140,wilayah,manggarai barat,manggarai barat|lale,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855873,-8.4332797,120.1409186,Raba,village,,Manggarai Barat,bbox,Q24577756,wilayah,manggarai barat,manggarai barat|raba,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855876,-8.5298403,120.3505675,Lewur,village,,Manggarai Barat,bbox,Q24577860,wilayah,manggarai barat,manggarai barat|lewur,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855884,-8.4422184,120.4396904,Wae Renca,village,,Manggarai Barat,bbox,Q12523812,wilayah,manggarai barat,manggarai barat|wae renca,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855903,-8.7938313,120.31102,Ceka Luju,village,,Manggarai Barat,bbox,Q24640433,wilayah,manggarai barat,manggarai barat|ceka luju,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855907,-8.7093707,120.1887296,Wae Mose,village,,Manggarai Barat,bbox,Q24598354,wilayah,manggarai barat,manggarai barat|wae mose,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855933,-8.3917321,119.8557239,Kampung Pasir Putih,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pasir putih,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855936,-8.6170082,120.4697205,Watu,village,,Manggarai Barat,bbox,Q12524239,wilayah,manggarai barat,manggarai barat|watu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855940,-8.6281799,120.372381,Pong Lao,village,,Manggarai Barat,bbox,Q24639000,wilayah,manggarai barat,manggarai barat|pong lao,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855950,-8.6472996,120.2936328,Popo,village,,Manggarai Barat,bbox,Q24640413,wilayah,manggarai barat,manggarai barat|popo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855957,-8.5652716,120.3158888,Nantal,village,,Manggarai Barat,bbox,Q24577872,wilayah,manggarai barat,manggarai barat|nantal,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855974,-8.6063919,120.2284929,Dunta,village,,Manggarai Barat,bbox,Q24596054,wilayah,manggarai barat,manggarai barat|dunta,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856002,-8.5368138,120.2527387,Tengku,village,,Manggarai Barat,bbox,Q24577874,wilayah,manggarai barat,manggarai barat|tengku,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856019,-8.5685878,120.4160155,Golo Wua,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|golo wua,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856046,-8.6632577,120.2073197,Galang,village,,Manggarai Barat,bbox,Q24596096,wilayah,manggarai barat,manggarai barat|galang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856049,-8.5374096,120.4370807,Bere,village,,Manggarai Barat,bbox,Q12475910,wilayah,manggarai barat,manggarai barat|bere,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856061,-8.6336863,120.2150081,Gurung,village,,Manggarai Barat,bbox,Q24596067,wilayah,manggarai barat,manggarai barat|gurung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856069,-8.5141328,120.4033529,Benteng Tubi,village,,Manggarai Barat,bbox,Q24641068,wilayah,manggarai barat,manggarai barat|benteng tubi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856080,-8.4020397,120.3888158,Watu Tango,village,,Manggarai Barat,bbox,Q24639992,wilayah,manggarai barat,manggarai barat|watu tango,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856082,-8.5230106,120.432321,Lenda,village,,Manggarai Barat,bbox,Q12494474,wilayah,manggarai barat,manggarai barat|lenda,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856086,-8.6446376,120.2389771,Pong Welak,village,,Manggarai Barat,bbox,Q24596082,wilayah,manggarai barat,manggarai barat|pong welak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856093,-8.6769156,120.3237463,Nao,village,,Manggarai Barat,bbox,Q24640421,wilayah,manggarai barat,manggarai barat|nao,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856098,-8.6060821,120.4681109,Mbau Muku,village,,Manggarai Barat,bbox,Q12497671,wilayah,manggarai barat,manggarai barat|mbau muku,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856113,-8.6114819,120.4619882,Lawir,village,,Manggarai Barat,bbox,Q12494176,wilayah,manggarai barat,manggarai barat|lawir,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856123,-8.3119457,120.4189418,Rura,village,,Manggarai Barat,bbox,Q24641125,wilayah,manggarai barat,manggarai barat|rura,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856130,-8.7484962,120.4828517,Koak,village,,Manggarai Barat,bbox,Q24639938,wilayah,manggarai barat,manggarai barat|koak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856132,-8.8073512,120.2773988,Satar Ruwuk,village,,Manggarai Barat,bbox,Q24640437,wilayah,manggarai barat,manggarai barat|satar ruwuk,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856134,-8.4563322,120.1472257,Nanga Kantor,village,,Manggarai Barat,bbox,Q24577757,wilayah,manggarai barat,manggarai barat|nanga kantor,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856138,-8.4983716,120.3539092,Tentang,village,,Manggarai Barat,bbox,Q24597014,wilayah,manggarai barat,manggarai barat|tentang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856143,-8.6614379,120.0924369,Golo Leleng,village,,Manggarai Barat,bbox,Q24578063,wilayah,manggarai barat,manggarai barat|golo leleng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856148,-8.6697741,120.4087009,Umung,village,,Manggarai Barat,bbox,Q24639947,wilayah,manggarai barat,manggarai barat|umung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856151,-8.6073209,120.3011427,Gelong,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|gelong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856174,-8.2896257,120.4029925,Robek,village,,Manggarai Barat,bbox,Q24639986,wilayah,manggarai barat,manggarai barat|robek,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856186,-8.669425,120.3771407,Ngkaer,village,,Manggarai Barat,bbox,Q24639946,wilayah,manggarai barat,manggarai barat|ngkaer,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856187,-8.5033116,119.7186039,Pasir Putih,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pasir putih,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856200,-8.5017506,119.8991993,Wae Kelambu,suburb,,Manggarai Barat,bbox,Q24578257,wilayah,manggarai barat,manggarai barat|wae kelambu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856206,-8.4332874,120.4650263,Ladur,village,,Manggarai Barat,bbox,Q12493414,wilayah,manggarai barat,manggarai barat|ladur,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856207,-8.5912198,120.3292181,Belang Turi,village,,Manggarai Barat,bbox,Q24639005,wilayah,manggarai barat,manggarai barat|belang turi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856212,-8.5968711,120.4230593,Wali,village,,Manggarai Barat,bbox,Q12523956,wilayah,manggarai barat,manggarai barat|wali,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856218,-8.809846,120.2558225,Borik,village,,Manggarai Barat,bbox,Q24640440,wilayah,manggarai barat,manggarai barat|borik,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856224,-8.5636595,120.4340044,Satar Ngkeling,village,,Manggarai Barat,bbox,Q24638755,wilayah,manggarai barat,manggarai barat|satar ngkeling,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856233,-8.6041357,120.3812289,Pong Murung,village,,Manggarai Barat,bbox,Q24638997,wilayah,manggarai barat,manggarai barat|pong murung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856234,-8.770139,120.3838047,Hilihintir,village,,Manggarai Barat,bbox,Q24640397,wilayah,manggarai barat,manggarai barat|hilihintir,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856235,-8.5940923,120.0103499,Cunca Lolos,village,,Manggarai Barat,bbox,Q19725045,wilayah,manggarai barat,manggarai barat|cunca lolos,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856240,-8.7270706,120.4192504,Wae Ajang,village,,Manggarai Barat,bbox,Q24639933,wilayah,manggarai barat,manggarai barat|wae ajang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856241,-8.3473541,120.2928263,Toe,village,,Manggarai Barat,bbox,Q24641117,wilayah,manggarai barat,manggarai barat|toe,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856244,-8.718192,120.1179321,Siru,village,,Manggarai Barat,bbox,Q24577953,wilayah,manggarai barat,manggarai barat|siru,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856255,-8.6995793,120.383405,Papang,village,,Manggarai Barat,bbox,Q24639934,wilayah,manggarai barat,manggarai barat|papang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856258,-8.4627615,120.3077102,Waning,village,,Manggarai Barat,bbox,Q24597047,wilayah,manggarai barat,manggarai barat|waning,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856261,-8.4936264,120.1752003,Pacar,village,,Manggarai Barat,bbox,Q24577760,wilayah,manggarai barat,manggarai barat|pacar,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856265,-8.4841052,120.3361623,Ndoso,village,,Manggarai Barat,bbox,Q24597039,wilayah,manggarai barat,manggarai barat|ndoso,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856266,-8.6578875,119.8972979,Tiwu Nampar,village,,Manggarai Barat,bbox,Q24578253,wilayah,manggarai barat,manggarai barat|tiwu nampar,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856271,-8.4499314,120.3932489,Golo Lanak,village,,Manggarai Barat,bbox,Q12484331,wilayah,manggarai barat,manggarai barat|golo lanak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856273,-8.8070113,120.2294797,Repi,village,,Manggarai Barat,bbox,Q24598284,wilayah,manggarai barat,manggarai barat|repi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856283,-8.5037013,120.4786941,Perak,village,,Manggarai Barat,bbox,Q26729587,wilayah,manggarai barat,manggarai barat|perak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856306,-8.462995,120.2926939,Compang Kules,village,,Manggarai Barat,bbox,Q24577876,wilayah,manggarai barat,manggarai barat|compang kules,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856323,-8.6155772,120.3281307,Bangka Lelak,village,,Manggarai Barat,bbox,Q24641093,wilayah,manggarai barat,manggarai barat|bangka lelak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856328,-8.5474657,120.1273626,Golo Lujang,village,,Manggarai Barat,bbox,Q24578530,wilayah,manggarai barat,manggarai barat|golo lujang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856335,-8.5481683,120.3828347,Tengku Lese,village,,Manggarai Barat,bbox,Q24641074,wilayah,manggarai barat,manggarai barat|tengku lese,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856339,-8.5785678,120.399944,K A K O R,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|k a k o r,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856341,-8.6049987,120.463461,Pitak,village,,Manggarai Barat,bbox,Q12505687,wilayah,manggarai barat,manggarai barat|pitak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856343,-8.6572751,119.9651862,Golo Manting,village,,Manggarai Barat,bbox,Q24578047,wilayah,manggarai barat,manggarai barat|golo manting,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856344,-8.4901407,120.491762,Bea Mese,village,,Manggarai Barat,bbox,Q12475477,wilayah,manggarai barat,manggarai barat|bea mese,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856346,-8.5610833,120.3486202,Coal,village,,Manggarai Barat,bbox,Q24577849,wilayah,manggarai barat,manggarai barat|coal,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856356,-8.5534996,120.169835,Loha,village,,Manggarai Barat,bbox,Q24577763,wilayah,manggarai barat,manggarai barat|loha,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856361,-8.5507248,120.3946764,Compang Dari,village,,Manggarai Barat,bbox,Q24641070,wilayah,manggarai barat,manggarai barat|compang dari,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856368,-8.5618564,120.4992369,Satar Tesem,village,,Manggarai Barat,bbox,Q19731958,wilayah,manggarai barat,manggarai barat|satar tesem,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856369,-8.5599273,120.3677014,Pong Lengor,village,,Manggarai Barat,bbox,Q24641077,wilayah,manggarai barat,manggarai barat|pong lengor,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856371,-8.6022071,119.9636886,Liang Ndara,village,,Manggarai Barat,bbox,Q19728440,wilayah,manggarai barat,manggarai barat|liang ndara,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856382,-8.3215382,120.4161865,Salama,village,,Manggarai Barat,bbox,Q24639991,wilayah,manggarai barat,manggarai barat|salama,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856384,-8.6158418,120.4931532,Carep,village,,Manggarai Barat,bbox,Q12478372,wilayah,manggarai barat,manggarai barat|carep,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856386,-8.5763209,119.7480927,Pasir Panjang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pasir panjang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856400,-8.6890301,120.199524,Daleng,village,,Manggarai Barat,bbox,Q24577951,wilayah,manggarai barat,manggarai barat|daleng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856402,-8.4964785,120.3225607,Momol,village,,Manggarai Barat,bbox,Q24597073,wilayah,manggarai barat,manggarai barat|momol,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856413,-8.752417,119.9213548,Mata Wae,village,,Manggarai Barat,bbox,Q24640446,wilayah,manggarai barat,manggarai barat|mata wae,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856422,-8.7871087,120.3629828,Tal,village,,Manggarai Barat,bbox,Q24639942,wilayah,manggarai barat,manggarai barat|tal,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856426,-8.5253188,120.4760971,Golo,village,,Manggarai Barat,bbox,Q19745842,wilayah,manggarai barat,manggarai barat|golo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856428,-8.5396385,120.371058,Dimpong,village,,Manggarai Barat,bbox,Q24641071,wilayah,manggarai barat,manggarai barat|dimpong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856434,-8.6609896,119.9418069,Golo Mbu,village,,Manggarai Barat,bbox,Q24578061,wilayah,manggarai barat,manggarai barat|golo mbu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856445,-8.760555,120.4483991,Langgo,village,,Manggarai Barat,bbox,Q24639939,wilayah,manggarai barat,manggarai barat|langgo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856447,-8.415915,120.190273,Rego,village,,Manggarai Barat,bbox,Q24577754,wilayah,manggarai barat,manggarai barat|rego,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856451,-8.6253768,120.4189909,Golo Dukal,village,,Manggarai Barat,bbox,Q12484329,wilayah,manggarai barat,manggarai barat|golo dukal,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856460,-8.7758638,120.3917708,Paka,village,,Manggarai Barat,bbox,Q24639941,wilayah,manggarai barat,manggarai barat|paka,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856464,-8.5245618,120.4994214,Barang,village,,Manggarai Barat,bbox,Q17998966,wilayah,manggarai barat,manggarai barat|barang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856466,-8.4913667,120.4413395,Bangka Ara,village,,Manggarai Barat,bbox,Q12474198,wilayah,manggarai barat,manggarai barat|bangka ara,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856468,-8.274296,120.4357493,Wangkung,village,,Manggarai Barat,bbox,Q24639996,wilayah,manggarai barat,manggarai barat|wangkung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856476,-8.5795089,120.420696,Lalong,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lalong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856484,-8.6706131,120.4538644,Mocok,village,,Manggarai Barat,bbox,Q24639937,wilayah,manggarai barat,manggarai barat|mocok,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856489,-8.5268477,119.8734315,Goron Talo,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|goron talo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856491,-8.7623279,120.4635415,Tado,village,,Manggarai Barat,bbox,Q24639948,wilayah,manggarai barat,manggarai barat|tado,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856493,-8.3052799,120.4605859,Baru,village,,Manggarai Barat,bbox,Q24639995,wilayah,manggarai barat,manggarai barat|baru,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856499,-8.5120567,120.4463464,Compang Cibal,village,,Manggarai Barat,bbox,Q19745634,wilayah,manggarai barat,manggarai barat|compang cibal,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856509,-8.6980146,120.349455,Ling,village,,Manggarai Barat,bbox,Q24640415,wilayah,manggarai barat,manggarai barat|ling,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856511,-8.4210295,120.3021176,Sambi,village,,Manggarai Barat,bbox,Q24641118,wilayah,manggarai barat,manggarai barat|sambi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856513,-8.564553,120.013709,Cunca Wulang,village,,Manggarai Barat,bbox,Q19725046,wilayah,manggarai barat,manggarai barat|cunca wulang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856514,-8.5573512,120.4438115,P O C O,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|p o c o,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856531,-8.6055893,120.103079,Watu Wangka,village,,Manggarai Barat,bbox,Q24599793,wilayah,manggarai barat,manggarai barat|watu wangka,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856538,-8.5251038,120.3246261,Raka,village,,Manggarai Barat,bbox,Q24597023,wilayah,manggarai barat,manggarai barat|raka,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856550,-8.5716427,120.3861647,Beorahong,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|beorahong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856559,-8.7825446,120.296008,Satar Luju,village,,Manggarai Barat,bbox,Q24640434,wilayah,manggarai barat,manggarai barat|satar luju,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856560,-8.7623812,120.0971651,Benteng Dewa,village,,Manggarai Barat,bbox,Q24598392,wilayah,manggarai barat,manggarai barat|benteng dewa,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856561,-8.569528,120.0332997,Tiwu Riwung,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|tiwu riwung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856562,-8.6526202,120.1508493,Golo Ronggot,village,,Manggarai Barat,bbox,Q24596007,wilayah,manggarai barat,manggarai barat|golo ronggot,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856565,-8.6219523,120.455388,Waso,village,,Manggarai Barat,bbox,Q12524186,wilayah,manggarai barat,manggarai barat|waso,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856566,-8.7861276,120.2846611,Satar Lenda,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|satar lenda,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856590,-8.7366047,119.8515627,Golo Mori,village,,Manggarai Barat,bbox,Q24578220,wilayah,manggarai barat,manggarai barat|golo mori,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856599,-8.5686815,120.2796038,Golo Ruu,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|golo ruu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856602,-8.4344235,119.991664,Tanjung Boleng,village,,Manggarai Barat,bbox,Q24578515,wilayah,manggarai barat,manggarai barat|tanjung boleng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856652,-8.466322,120.0886133,Golo Sepang,village,,Manggarai Barat,bbox,Q24578519,wilayah,manggarai barat,manggarai barat|golo sepang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856681,-8.6071615,120.4821344,Langgo,village,,Manggarai Barat,bbox,Q24639939,wilayah,manggarai barat,manggarai barat|langgo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856685,-8.4837403,119.8979647,Batu Cermin,village,,Manggarai Barat,bbox,Q24578247,wilayah,manggarai barat,manggarai barat|batu cermin,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856686,-8.5736905,120.3452444,Goloworok,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|goloworok,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856711,-8.5967952,120.4115198,Benteng Kuwu,village,,Manggarai Barat,bbox,Q24639004,wilayah,manggarai barat,manggarai barat|benteng kuwu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856724,-8.7825085,120.4281588,Legu,village,,Manggarai Barat,bbox,Q24639940,wilayah,manggarai barat,manggarai barat|legu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856727,-8.5800318,120.2259624,Semang,village,,Manggarai Barat,bbox,Q24596044,wilayah,manggarai barat,manggarai barat|semang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856728,-8.5597045,120.4032457,Golo Langkok,village,,Manggarai Barat,bbox,Q24641076,wilayah,manggarai barat,manggarai barat|golo langkok,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856732,-8.4763019,120.4933692,Lando,village,,Manggarai Barat,bbox,Q12493844,wilayah,manggarai barat,manggarai barat|lando,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856736,-8.5157845,119.7273008,Pasir Putih,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pasir putih,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856738,-8.5545151,120.3371063,Sama,village,,Manggarai Barat,bbox,Q24577869,wilayah,manggarai barat,manggarai barat|sama,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856750,-8.4817867,120.3738205,Pong Narang,village,,Manggarai Barat,bbox,Q24597095,wilayah,manggarai barat,manggarai barat|pong narang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856755,-8.3865233,120.2267299,Nggalak,village,,Manggarai Barat,bbox,Q24641119,wilayah,manggarai barat,manggarai barat|nggalak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856756,-8.4395772,120.4508913,Riung,village,,Manggarai Barat,bbox,Q12508759,wilayah,manggarai barat,manggarai barat|riung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856763,-8.5813108,119.9131976,Watu Nggelek,village,,Manggarai Barat,bbox,Q24578234,wilayah,manggarai barat,manggarai barat|watu nggelek,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856768,-8.5284884,120.0323342,Golo Ketak,village,,Manggarai Barat,bbox,Q24578508,wilayah,manggarai barat,manggarai barat|golo ketak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856775,-8.3875709,120.1384952,Bari,village,,Manggarai Barat,bbox,Q24577750,wilayah,manggarai barat,manggarai barat|bari,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856777,-8.5759723,120.4805814,Wae Rii,village,,Manggarai Barat,bbox,Q24638768,wilayah,manggarai barat,manggarai barat|wae rii,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856787,-8.7537384,120.2126055,Surunumbeng,village,,Manggarai Barat,bbox,Q24598307,wilayah,manggarai barat,manggarai barat|surunumbeng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856791,-8.7215238,120.2538352,Ngancar,village,,Manggarai Barat,bbox,Q24577957,wilayah,manggarai barat,manggarai barat|ngancar,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856796,-8.6951179,120.1762001,Poco Rutang,village,,Manggarai Barat,bbox,Q24577956,wilayah,manggarai barat,manggarai barat|poco rutang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856802,-8.471699,120.2169146,Kombo,village,,Manggarai Barat,bbox,Q24577759,wilayah,manggarai barat,manggarai barat|kombo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856807,-8.5836703,120.2576853,Ranggu,village,,Manggarai Barat,bbox,Q19731409,wilayah,manggarai barat,manggarai barat|ranggu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856809,-8.5243001,120.4604725,Pagal,village,,Manggarai Barat,bbox,Q12501926,wilayah,manggarai barat,manggarai barat|pagal,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856813,-8.4776478,120.4463649,Timbu,village,,Manggarai Barat,bbox,Q12521488,wilayah,manggarai barat,manggarai barat|timbu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856815,-8.7244767,120.3908318,Ponggeok,village,,Manggarai Barat,bbox,Q24639951,wilayah,manggarai barat,manggarai barat|ponggeok,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856823,-8.2988022,120.3520532,Para Lando,village,,Manggarai Barat,bbox,Q24641124,wilayah,manggarai barat,manggarai barat|para lando,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1286941997,-8.4125021,119.8672832,"Sudamala Resort, Seraya, Flores-Komodo",,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|sudamala resort seraya flores komodo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1712570821,-8.4549172,119.8691508,Waecicu Eden Beach,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|waecicu eden beach,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811190107,-8.5648035,120.0422731,Ndiheng,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|ndiheng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811190110,-8.5740546,120.0485172,Kengos,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|kengos,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811190120,-8.5749378,120.0378158,Kampung Kondas,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|kondas,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811190131,-8.5842815,120.0484421,Ndewel,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|ndewel,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811190133,-8.5748445,120.0310172,Kampung Pampa,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pampa,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811190137,-8.5851302,120.057111,Podong,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|podong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811190159,-8.5852893,120.0447085,Noa,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|noa,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811291443,-8.6124603,120.0447043,Rangga Watu,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|rangga watu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811291515,-8.5841257,120.0370117,Kumbuk,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|kumbuk,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811291523,-8.5834838,120.0290509,Mejer,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|mejer,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811291551,-8.5939067,120.0179471,Roe,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|roe,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811294052,-8.5811552,120.0200172,Ranong,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|ranong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811302923,-8.5677835,120.0193222,Meleng,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|meleng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811308048,-8.5937356,120.0285638,Wae Masa,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|wae masa,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811319137,-8.5937529,120.0521662,Muntung,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|muntung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811330282,-8.6199423,120.0499396,Nuri,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|nuri,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811330318,-8.5937158,120.0463082,Mantang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|mantang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811387234,-8.6522005,120.0484057,Rambang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|rambang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811387237,-8.6500845,120.0381543,Compang,village,,Manggarai Barat,bbox,Q24577762,wilayah,manggarai barat,manggarai barat|compang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811387254,-8.6244682,120.0533839,Rekas,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|rekas,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811387256,-8.6176422,120.055181,Mbarang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|mbarang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811387264,-8.6260172,120.0496934,Senge,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|senge,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811387265,-8.6490397,120.010844,Werang,village,,Manggarai Barat,bbox,Q12524424,wilayah,manggarai barat,manggarai barat|werang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811387267,-8.6487533,120.0287076,Galang,village,,Manggarai Barat,bbox,Q24596096,wilayah,manggarai barat,manggarai barat|galang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811387268,-8.6256722,120.0515173,Tembarai,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|tembarai,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811387281,-8.6407928,120.0548001,Rahak,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|rahak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811387283,-8.6454016,120.0415285,Loha,village,,Manggarai Barat,bbox,Q24577763,wilayah,manggarai barat,manggarai barat|loha,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811395990,-8.6410474,120.0691338,Limbung,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|limbung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811395991,-8.6121102,120.0591667,Bambor,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|bambor,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811395992,-8.6476661,120.0712796,Dahot,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|dahot,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811395993,-8.6499572,120.0851842,Tenda,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|tenda,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811395994,-8.6266215,120.1080795,Rempong,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|rempong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811395995,-8.6318563,120.0645151,Terong,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|terong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811395996,-8.6574668,120.0593813,Bibang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|bibang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811395997,-8.6552579,120.0720038,Pusut,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pusut,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811395998,-8.6329859,120.0664462,Wae Ngguar,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|wae ngguar,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811395999,-8.6547663,120.1041484,Po'ong Cowang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|po ong cowang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811396000,-8.6478889,120.1053222,Lengkong Kaca,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lengkong kaca,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1811401076,-8.6657398,120.1063843,Indrong,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|indrong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812262946,-8.5680575,119.9071753,Handel,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|handel,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812262951,-8.5497458,119.9212301,Nggorang,village,,Manggarai Barat,bbox,Q24578242,wilayah,manggarai barat,manggarai barat|nggorang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812262953,-8.577107,119.9067783,Watu Weri,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|watu weri,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812262954,-8.5718556,119.9043214,Munting Kajang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|munting kajang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812269941,-8.56305,119.8815977,Lobo usu,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lobo usu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812269957,-8.5891584,119.8870694,Benteng,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|benteng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812269961,-8.5888508,119.8942256,Pongkor,village,,Manggarai Barat,bbox,Q24639932,wilayah,manggarai barat,manggarai barat|pongkor,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812269967,-8.5875672,119.8990643,Roang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|roang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812269969,-8.5821674,119.8805892,Translok,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|translok,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812269970,-8.5852439,119.8860287,Duwe,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|duwe,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812269971,-8.5790802,119.8982382,Sok Rutung,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|sok rutung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812269987,-8.5674528,119.8854494,Weor,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|weor,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812280394,-8.5463507,119.9002981,Palembang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|palembang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812280409,-8.5463719,119.897927,Capi,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|capi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812280422,-8.5291414,119.8927021,Kaper,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|kaper,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812280426,-8.5405259,119.8959422,Merombok,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|merombok,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812324706,-8.6845911,120.145055,Lendo,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lendo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812324710,-8.6950059,120.2080762,Daleng,village,,Manggarai Barat,bbox,Q24577951,wilayah,manggarai barat,manggarai barat|daleng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812324711,-8.6864365,120.2621281,Rangga,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|rangga,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812324712,-8.6492509,120.0567996,Ndiri,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|ndiri,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812324716,-8.6894274,120.2568066,Dempol,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|dempol,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812324717,-8.7089413,120.1687443,Malwatar,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|malwatar,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1812324718,-8.6633789,120.1376307,Tuwa,village,,Manggarai Barat,bbox,Q12522835,wilayah,manggarai barat,manggarai barat|tuwa,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1819687393,-8.5425757,120.0508603,Repes,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|repes,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1819690871,-8.5232097,120.053285,Sa'a,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|sa a,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1819690874,-8.5160901,120.0498839,Betong,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|betong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1819690880,-8.4960144,120.0411614,Wate,village,,Manggarai Barat,bbox,Q121080130,wilayah,manggarai barat,manggarai barat|wate,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1819690890,-8.524918,120.0562569,Kaca,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|kaca,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1819690891,-8.5000784,120.0460859,Tendang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|tendang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1819690892,-8.5007045,120.0487896,Cangkang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|cangkang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1819692353,-8.5052353,120.0689169,Kondo,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|kondo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1819692354,-8.4988582,120.0798925,Lando,village,,Manggarai Barat,bbox,Q12493844,wilayah,manggarai barat,manggarai barat|lando,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1819692355,-8.49368,120.0542184,Nggieng,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|nggieng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1819692356,-8.5130767,120.0655051,Mberheleng,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|mberheleng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1819714325,-8.4540569,120.0835499,Terang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|terang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1819900011,-8.636642,120.0134093,Mbodong,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|mbodong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1825119896,-8.6054247,120.0708359,Rengkas,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|rengkas,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1825119901,-8.5988688,120.0771015,Meter,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|meter,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1825119905,-8.5864252,120.0685507,Raut,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|raut,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1825119911,-8.5736947,120.0621241,Leka,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|leka,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1825150372,-8.6200847,120.0409024,Nara,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|nara,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1825150383,-8.6105589,120.0534015,Golo Menes,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|golo menes,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1825155621,-8.5983968,120.0364929,Ngirang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|ngirang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1825155622,-8.6266879,120.0357499,Lokot,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lokot,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1825155623,-8.5965881,120.0270193,Ndole,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|ndole,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1825155624,-8.6063327,120.0321257,Informasi Burung Indonesia,,information,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|informasi burung indonesia,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1830342400,-8.5834036,119.9467215,Mamis,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|mamis,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1830342401,-8.5650926,119.9352201,Dalong,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|dalong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1840956100,-8.5998735,120.0232281,Langgo,village,,Manggarai Barat,bbox,Q24639939,wilayah,manggarai barat,manggarai barat|langgo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1840970027,-8.5505004,120.0198153,Rintung,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|rintung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1840970028,-8.5426314,120.0170678,Sita,village,,Manggarai Barat,bbox,Q24576991,wilayah,manggarai barat,manggarai barat|sita,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1840970029,-8.5394402,120.0095965,Tiwu Pungkang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|tiwu pungkang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1840970030,-8.5408434,120.0364024,Dadar,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|dadar,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1840970031,-8.5407824,120.0026871,Pungkang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pungkang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+2728100811,-8.585656,120.3494518,Rentung,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|rentung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+2728117718,-8.565844,120.3132876,Golo Welu,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|golo welu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+2728262787,-8.6112206,120.4733351,Susteran,,hostel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|susteran,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+2728288802,-8.5898192,120.3515748,Maras,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|maras,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3293560049,-8.498902,119.8828068,L BAJO HOTEL KOMODO,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|l bajo hotel komodo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3320914036,-8.4794411,119.899716,Cave Office Registration,,information,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|cave office registration,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3748203171,-8.5909627,120.4614144,FX72,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|fx72,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3748206031,-8.4862789,119.8782778,Blue Parrot,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|blue parrot,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3844119639,-8.6077039,120.4669681,Sindha,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|sindha,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3844120008,-8.6078392,120.4654741,Karya,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|karya,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3844120013,-8.8464429,120.3080821,Homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3844120270,-8.6159224,120.4669976,Bunga,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|bunga,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3844120272,-8.6089636,120.4681349,Manggarai,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|manggarai,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3844120275,-8.6112761,120.4713964,Rima,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|rima,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3900657375,-8.8143671,120.4347946,Iteng,village,,Manggarai Barat,bbox,Q24639952,wilayah,manggarai barat,manggarai barat|iteng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3900782593,-8.4391125,119.8771421,Luwansa,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|luwansa,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3900796440,-8.4572058,119.8715755,Plataran Komodo Beach Resort,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|plataran komodo beach resort,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3948781831,-8.6584187,119.7160696,Rinca island viewpoint over the bay,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|rinca island viewpoint over the bay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4122328190,-8.4934438,119.8790284,Manta Manta Homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|manta manta homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4213559292,-8.4924703,119.8816368,CF komodo hotel,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|cf komodo hotel,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4218613727,-8.4908446,119.8786538,Vila Tasya,,hostel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|vila tasya,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4218623604,-8.4921121,119.8794698,Villa Seirama Alam,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|villa seirama alam,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4254035992,-8.4937689,119.8794396,Bajo View,,hostel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|bajo view,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4257985294,-8.4963949,119.8793923,Komodo Indah,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|komodo indah,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4282719590,-8.845999,120.307551,War Rebo Lodge,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|war rebo lodge,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4299311389,-8.4905495,119.8772093,Orange (OYO 841),,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|orange oyo 841,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4313831289,-8.4967898,119.8810853,Surya,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|surya,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4316343004,-8.4900176,119.8773472,Komodo Lodge,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|komodo lodge,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4365795889,-8.6112344,119.807814,Scuba Junkie Komodo,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|scuba junkie komodo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4368831194,-8.6172781,120.4481803,Mbeliling Homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|mbeliling homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4418911097,-8.497329,119.8800187,Kampung Bule,,hostel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|bule,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4430252090,-8.4916475,119.8819642,CF komodo,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|cf komodo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4430626232,-8.4631253,119.8758515,Amelia view point,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|amelia view point,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4478789589,-8.4908713,119.8772314,Inka Homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|inka homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4483188703,-8.5856932,120.3768988,Spiderweb rice terrace viewpoint hill,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|spiderweb rice terrace viewpoint hill,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4503669290,-8.4300904,119.8756775,Dozzas Viewpoint,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|dozzas viewpoint,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4503675789,-8.4622541,119.8757686,SUNSET HILL,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|sunset hill,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4503675889,-8.4636131,119.8757841,Sylvia Hill,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|sylvia hill,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4533559389,-8.5186232,119.8735376,Luwansa,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|luwansa,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4600226993,-8.4940485,119.8785378,Bajo Nature Backpackers,,hostel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|bajo nature backpackers,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4623220289,-8.4639597,119.87214,Waecicu Beach,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|waecicu beach,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4663124295,-8.4915063,119.8770198,Centro,,hostel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|centro,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4728877395,-8.4471548,119.8661352,Sunset Point,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|sunset point,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4729005492,-8.3078753,120.48825,Nisang Nai,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|nisang nai,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4730159891,-8.3080638,120.49066,Alam Damai,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|alam damai,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4730161791,-8.3119228,120.4886918,Reo Family Homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|reo family homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4730435921,-8.7070484,120.161357,Penginapan Damai,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|penginapan damai,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4731719621,-8.646217,120.0113715,Homestay Peres,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|homestay peres,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4737363922,-8.4876563,119.8796139,Ciao,,hostel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|ciao,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4791201221,-8.4861643,119.8779625,Eddy Home Sweet Home,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|eddy home sweet home,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4791341424,-8.4894079,119.8768305,trash hero office,,information,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|trash hero office,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4822513022,-8.50627,119.8840785,Centro Bajo,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|centro bajo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4822908322,-8.6099377,120.469399,S.B.B. Homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|s b b homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4822935518,-8.6045714,120.4684511,Hotel,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|hotel,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4855553622,-8.4983942,119.8810168,Sunrise,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|sunrise,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4898703721,-8.5618589,119.9987088,Ticket counter for waterfall,,information,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|ticket counter for waterfall,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4917961121,-8.5306104,120.4441762,Liang Bua Museum,,museum,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|liang bua museum,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4930812326,-8.4952504,119.8786916,Eco Tree O'tel,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|eco tree o tel,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4951836722,-8.7867543,120.16531,Beach camping,,camp_site,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|beach camping,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4959485422,-8.5306163,120.4442581,Museum Mini Liang Bua,,museum,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|museum mini liang bua,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4959496721,-8.5308277,120.44347,Liang Bua cave (Hobbit cave),,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|liang bua cave hobbit cave,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4959496821,-8.6065356,120.4669695,Sky Flores,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|sky flores,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4963414124,-8.6456205,120.3439505,Cancar Rice Terrace Spider Web,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|cancar rice terrace spider web,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4963421024,-8.593405,119.9543551,View point on Labuan Bajo & Komodo,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|view point on labuan bajo komodo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4963432121,-8.6459788,120.3437708,Big terrace rice field,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|big terrace rice field,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4963432221,-8.5836575,119.9915558,View point on Labuan Bajo & Komodo,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|view point on labuan bajo komodo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4989015521,-8.4933763,119.877865,Mutiara,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|mutiara,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5002489921,-8.5583586,119.995325,Cancan walung,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|cancan walung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5004568522,-8.5978488,120.4863876,Rice Terraces,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|rice terraces,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5040268125,-8.6317708,120.359511,Ntala Mese Homestay - Organic Garden,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|ntala mese homestay organic garden,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5048051222,-8.6515663,120.0762584,Tado Homestay,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|tado homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5090925021,-8.6053305,120.46803,D-Rima Homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|d rima homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5106607622,-8.4930109,119.8778628,Green Hill,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|green hill,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5114515322,-8.5769535,119.6808266,Pengah Kecil,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|pengah kecil,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5130559421,-8.4879891,119.877565,Mawar,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|mawar,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5152758324,-8.8076212,120.3022132,Denge Wae Rebo Homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|denge wae rebo homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5181438838,-8.4934468,119.8782273,Bajo Beach,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|bajo beach,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5224819122,-8.492473,119.877227,Blue Ocean,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|blue ocean,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5248196525,-8.4619887,119.8762713,Love Hill,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|love hill,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5261689130,-8.5446994,119.8761314,Buffalo rice terraces,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|buffalo rice terraces,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5328954822,-8.6536601,120.0819258,Komachi House Restaurant and Homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|komachi house restaurant and homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5360064721,-8.5893136,120.4569946,Hobbit Hill Homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|hobbit hill homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5411946677,-8.5202266,119.8739697,Marshel Oldge,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|marshel oldge,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5411946678,-8.5211034,119.8741369,Cajoma,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|cajoma,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5411946679,-8.5216408,119.8719216,Puri Sari,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|puri sari,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5411946707,-8.5245423,119.8724514,La belle étoile,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|la belle toile,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5411946708,-8.5251411,119.8671652,The Jayakarta Suites Komodo-Flores,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|the jayakarta suites komodo flores,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5411946717,-8.5045657,119.8787455,Laprima,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|laprima,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5418809330,-8.5688251,120.4769263,wonderful view rice field,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|wonderful view rice field,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5487974722,-8.4980448,119.7573025,Kanawa Snorkeling Spot,locality,attraction,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|kanawa snorkeling spot,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5492543286,-8.4923952,119.8774915,Komodo Explorer,,information,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|komodo explorer,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5492543287,-8.4905734,119.8792908,Pesona,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|pesona,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5531100522,-8.4891699,119.8760487,Siola,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|siola,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5556051731,-8.5258753,119.8916388,G-Rima Homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|g rima homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5570867121,-8.4666231,119.8733936,Coconut Beach Resort,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|coconut beach resort,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5575985515,-8.6173183,120.4460233,V & D Homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|v d homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5576004675,-8.6121633,120.4460047,Ruteng Pu'u traditional village,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|ruteng pu u traditional village,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5601927821,-8.4724073,119.8833501,sunset,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|sunset,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5610469033,-8.7179498,120.0021336,Pertus Homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|pertus homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5610469037,-8.6064304,120.4052878,Wangkung,village,,Manggarai Barat,bbox,Q24639996,wilayah,manggarai barat,manggarai barat|wangkung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5616256830,-8.4516654,119.8629958,Labuanbajo Viewpoint,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|labuanbajo viewpoint,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5626817022,-8.495331,119.878751,Avrila Adventure,,information,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|avrila adventure,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5654955921,-8.7179341,120.0020856,Petrus Homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|petrus homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5742512121,-8.4961659,119.8788384,Mutiara,,hostel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|mutiara,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5760423321,-8.5152066,119.6944323,Sebayor Kecil Dive Site,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|sebayor kecil dive site,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5761255285,-8.8069101,120.3025936,Denge,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|denge,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5761287738,-8.7693197,120.2839798,Wae Rebo,village,yes,Manggarai Barat,bbox,Q19744961,wilayah,manggarai barat,manggarai barat|wae rebo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5800042653,-8.5064345,119.9024779,Komodo Boutique Hotel,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|komodo boutique hotel,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5817337353,-8.5894026,120.4709365,Beautiful view over Ruteng and Rice fields,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|beautiful view over ruteng and rice fields,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5843633585,-8.4929054,119.9994631,Viewpoint over villages by the sea,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|viewpoint over villages by the sea,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5843633685,-8.5497063,120.226467,View over the mountains,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|view over the mountains,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5844889686,-8.4562341,119.9505134,Local boats to Rangko cave for about 300-350k per boat,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|local boats to rangko cave for about 300 350k per boat,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5845305187,-8.5518075,120.408979,Traditional House Beokina,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|traditional house beokina,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5845887986,-8.6582388,120.0821474,Way to ricefield viewpoint,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|way to ricefield viewpoint,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5845916685,-8.6568114,120.0796147,Spider Web Rice Field Viewpoint,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|spider web rice field viewpoint,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5845916785,-8.6579245,120.0816256,Way to ricefield viewpoint,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|way to ricefield viewpoint,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5845916885,-8.6540114,120.0817138,Way to ricefield viewpoint,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|way to ricefield viewpoint,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5911447386,-8.4929117,119.8794008,Bayview Gardens,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|bayview gardens,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5956431385,-8.5325301,120.382384,Lookout parking Tengku Lese waterfall,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|lookout parking tengku lese waterfall,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5963404786,-8.5021923,119.8911053,Homestay Sahu,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|homestay sahu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5973662087,-8.4983855,119.8791989,La bohème,,hostel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|la boh me,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6086688391,-8.6045664,120.4684623,SpringHill Restaurant,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|springhill restaurant,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6122455885,-8.5727541,120.451376,Sun Rice Homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|sun rice homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6427056647,-8.6051982,119.7683059,Flying Fox Island,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|flying fox island,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6427911369,-8.4924627,119.8816334,CFKomodo,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|cfkomodo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6427911371,-8.4967982,119.8810834,Surya Hotel,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|surya hotel,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6446547666,-8.5956209,119.9577295,Melo,village,,Manggarai Barat,bbox,Q12497953,wilayah,manggarai barat,manggarai barat|melo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6446562167,-8.5903172,119.9468912,Sten Lodge eco Homestay,,hostel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|sten lodge eco homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6467592085,-8.4879175,119.8835448,Tarsan,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|tarsan,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6543738388,-8.503082,119.8811943,Kalton,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|kalton,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6565440287,-8.7175667,120.0018869,Camping on the lake. If you have a tent you can sleep here. Very beautiful sunset and sunrise.,,camp_site,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|camping on the lake if you have a tent you can sleep here very beautiful sunset and sunrise,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6579411385,-8.7240471,120.0074389,Its nice a view over the lake. But its difficult to find a way around the jungle.,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|its nice a view over the lake but its difficult to find a way around the jungle,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6595641985,-8.491725,119.8780339,Triple 8 Suites,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|triple 8 suites,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6602117185,-8.5053103,119.8790555,Plago,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|plago,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6647133878,-8.4884148,119.8800795,La Cecile,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|la cecile,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6715106292,-8.5821919,120.4501288,Ricefields,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|ricefields,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6721864787,-8.605613,119.7698267,Bats,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|bats,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6721864885,-8.6188676,119.7856908,Kampung Rinca,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|rinca,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6738957566,-8.4905288,119.8851553,Hotel Bonne Nuit,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|hotel bonne nuit,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6748750685,-8.4969286,119.8802503,Ataflores House,,hostel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|ataflores house,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6763635485,-8.48937,119.8777778,Seaesta Komodo,,hostel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|seaesta komodo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6787484788,-8.4943352,119.8876693,Aileen,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|aileen,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6875167385,-8.653772,120.0817898,Start trek to the spider rice field viewpoint,,information,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|start trek to the spider rice field viewpoint,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6897936887,-8.4351235,119.9633389,Cave,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|cave,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+7072286285,-8.4982989,119.8788573,wooden bridge,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|wooden bridge,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+7101112357,-8.8488601,120.3064484,Dintor,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|dintor,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+7162529785,-8.5741421,120.4122295,Traditional house,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|traditional house,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+7174705485,-8.4936507,119.865382,Sunset boat,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|sunset boat,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+7182745173,-8.4894529,119.8782091,Mawar,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|mawar,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+8032975283,-8.5541165,119.6524858,Pasir Putih,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pasir putih,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+8032975284,-8.5496603,119.6818398,Pasir Putih,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pasir putih,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+8032975305,-8.5137982,119.701538,Pasir Putih,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pasir putih,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+8041751801,-8.6203351,119.7864407,Kampung Rinca,village,attraction,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|rinca,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+8888567093,-8.3081259,120.4903677,Penginapan Alam Damai,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|penginapan alam damai,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+9242073494,-8.4889755,119.8770659,Dragon Dive Komodo Resort,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|dragon dive komodo resort,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+9362949049,-8.6940502,119.6880742,Pulau Rinca,island,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pulau rinca,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+10031009717,-8.8223762,120.1996785,Viewpoint,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|viewpoint,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+10031009718,-8.8208751,120.2025353,Homestay and turtle conservation site,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|homestay and turtle conservation site,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+10031024217,-8.4919454,119.8756825,"Ferry to Sumbawa (Sape), starts 10am everyday",,information,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|ferry to sumbawa sape starts 10am everyday,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+10159004318,-8.4858619,119.8780319,bajo sunsets hostel,,hostel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|bajo sunsets hostel,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+10161174217,-8.4651539,119.8973308,path down,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|path down,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+10287612665,-8.6087961,120.4646734,MJR ticketing Guesthouse,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|mjr ticketing guesthouse,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+10294630650,-8.4993641,119.8789811,Selini on the Hill Villas & Spa,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|selini on the hill villas spa,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+10895962839,-8.3935842,120.2738033,Pateng,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pateng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+10895962840,-8.3920197,120.2865513,Sambor,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|sambor,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+10895973021,-8.5306489,120.112652,Sano Limbung Homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|sano limbung homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+10897793205,-8.5011304,119.9048595,Guest House dValerie,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|guest house dvalerie,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+10927699505,-8.465607,119.8972566,Theodor Lebuan Bajo,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|theodor lebuan bajo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+11045832352,-8.5227938,119.8714042,Sudamala Resort,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|sudamala resort,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+11109305613,-8.4901149,119.8826526,Parlezo,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|parlezo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+11276738671,-8.4937597,119.8783347,Pu'u Pau Hostel & Caffee Shop,,hostel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|pu u pau hostel caffee shop,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+11293269669,-8.4941238,119.8874508,Agus Family homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|agus family homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+11331051870,-8.6023985,119.7926991,Strawberry Rocks,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|strawberry rocks,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+11640097669,-8.4998422,119.8780028,The new pier is a dead end,,information,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|the new pier is a dead end,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+11779490327,-8.4858632,119.896766,Gio's place,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|gio s place,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+11888338805,-8.4985762,119.8827435,Zasgo Hotel,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|zasgo hotel,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+11908527622,-8.7030269,120.0397968,DESA POCO DEDENG,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|poco dedeng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+11976807069,-8.6112379,120.4888487,Wisma Po'ong,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|wisma po ong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12137523701,-8.7084649,120.1655025,KOST ANROYS MALAWATAR LEMBOR,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|kost anroys malawatar lembor,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12139436502,-8.6148648,120.4540243,Ruteng Hostel,,hostel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|ruteng hostel,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751715,-8.5419496,120.2640683,Nao,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|nao,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751716,-8.5409218,120.2566555,Hawe,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|hawe,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751717,-8.535707,120.2604938,Wajur,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|wajur,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751718,-8.545062,120.2473972,Ngalo,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|ngalo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751719,-8.5409559,120.2437429,Longgo,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|longgo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751720,-8.5511457,120.2628239,Lenga,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lenga,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751721,-8.5521986,120.2750305,Leda,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|leda,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751722,-8.542489,120.2806789,Beanggorong,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|beanggorong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751723,-8.5404228,120.2801676,Lambur,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lambur,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751724,-8.5444381,120.2915191,Bombong,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|bombong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751725,-8.5453231,120.2974371,Dahang,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|dahang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751726,-8.5572216,120.281034,Runa,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|runa,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751727,-8.5650339,120.280991,Sukakiong,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|sukakiong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751728,-8.5646186,120.2789837,Buse,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|buse,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751729,-8.5646679,120.2778129,Pelo,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pelo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751730,-8.5644075,120.2757843,Sukabangka,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|sukabangka,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751731,-8.5650268,120.2721507,Tebang,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|tebang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751732,-8.567847,120.2666928,Teno,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|teno,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751733,-8.5740838,120.25944,Tado,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|tado,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751734,-8.5691379,120.2566623,Koet,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|koet,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751735,-8.5667146,120.2564166,Ndaung,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|ndaung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751736,-8.5656647,120.2511817,Redek,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|redek,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751737,-8.5628068,120.2493287,Lawi,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lawi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751738,-8.5631676,120.2463608,Tado,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|tado,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751739,-8.5688559,120.2430985,Moncok,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|moncok,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751740,-8.5766067,120.2341254,Borong,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|borong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751741,-8.5760143,120.2294416,Daleng,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|daleng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751742,-8.5783163,120.2274943,Wora,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|wora,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751743,-8.5791006,120.2407609,Nggorongkotak,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|nggorongkotak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751744,-8.5867201,120.2386839,Lempe,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lempe,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751745,-8.5816712,120.2493597,Nggarong,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|nggarong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751746,-8.5837183,120.2614785,Beakalo,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|beakalo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751747,-8.5842787,120.2624549,Lamas,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lamas,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751748,-8.5861117,120.2643701,Bilas,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|bilas,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751749,-8.5881067,120.2632913,Ker,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|ker,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751750,-8.5937418,120.2664036,Pata,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pata,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751751,-8.5898904,120.2724332,Lasang,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lasang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347751752,-8.5817185,120.2712561,Dadar,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|dadar,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347878118,-8.5395016,120.2887184,Damu,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|damu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347878119,-8.528426,120.2886311,Balo,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|balo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347878120,-8.5228987,120.2780338,Kotok,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|kotok,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347878121,-8.5263099,120.270958,Dengko,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|dengko,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347878122,-8.5229516,120.2670994,Rejing,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|rejing,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347878123,-8.5240156,120.2666366,Wol,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|wol,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347878124,-8.5194966,120.2611864,Welik,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|welik,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347878125,-8.5160261,120.256502,Lokot,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lokot,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347878126,-8.5206558,120.2520986,Masing,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|masing,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347878127,-8.5140158,120.2353474,Tuwa,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|tuwa,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347878128,-8.5346201,120.2228834,Kompol,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|kompol,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347878129,-8.5486959,120.2330002,Gonggo,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|gonggo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347878130,-8.5628601,120.2206963,Subu,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|subu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347878131,-8.5926389,120.217744,Sunsapolo,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|sunsapolo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12347878132,-8.5954307,120.227585,Dunta,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|dunta,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348554460,-8.6200567,120.2073088,Baang,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|baang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348554461,-8.6337164,120.2084273,Lalang,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lalang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348554462,-8.6431992,120.2103639,Lui,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lui,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348554463,-8.6472802,120.2011719,Lembur,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lembur,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348554464,-8.6453736,120.200319,Lale,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lale,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348554465,-8.6396936,120.1893783,Deru,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|deru,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348554466,-8.63784,120.174492,Pao,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|pao,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348554467,-8.6316215,120.1744223,Datak,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|datak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348561123,-8.6161451,120.1763588,Konal,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|konal,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348561124,-8.6130635,120.1794997,Rehok,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|rehok,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348561125,-8.5913169,120.1816347,Benteng,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|benteng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348561126,-8.5958466,120.1712868,Nggawung,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|nggawung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348561127,-8.5947036,120.1542655,Dahak,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|dahak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348561160,-8.5996603,120.1377833,Jengok,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|jengok,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348561161,-8.5797216,120.1253888,Toe,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|toe,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348561162,-8.5832278,120.1178008,Bobong,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|bobong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348561163,-8.5669007,120.1379818,Laing,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|laing,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348561164,-8.5584001,120.1472434,Tanggar,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|tanggar,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348561165,-8.5639142,120.1921087,Tebo,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|tebo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348561166,-8.5743536,120.2001339,Sewan,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|sewan,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12348561167,-8.596621,120.1889652,Tontol,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|tontol,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12559496101,-8.4826513,119.8793093,Pondok Kul Kul,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|pondok kul kul,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12642245460,-8.2948907,120.4888888,Manggarai Mangrove Center Nanga Banda,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|manggarai mangrove center nanga banda,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12642250922,-8.311931,120.4834369,Hotel Paradiso Reo,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|hotel paradiso reo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12676136701,-8.4885404,119.8970265,World Bnb,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|world bnb,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12888458701,-8.4908028,119.8957092,Pendik Homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|pendik homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12998397401,-8.489952,119.8832792,Green Prundi,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|green prundi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13011516301,-8.4914235,119.8828429,Monte Prundi,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|monte prundi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13086196201,-8.4873246,119.8847279,Bertus Guesthouse,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|bertus guesthouse,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13113417667,-8.2461273,120.4370176,Tempat Wisata Rohani Torong Besi,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|tempat wisata rohani torong besi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13195379901,-8.4986609,119.8792515,Komodo Shores Homestay (reception at La Bohème),,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|komodo shores homestay reception at la boh me,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13284394501,-8.6224806,120.4476834,Natalia Homestay,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|natalia homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13407892633,-8.3733777,120.3403164,Mother Mary's Statue,,artwork,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|mother mary s statue,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13407959972,-8.3685035,120.3474997,Wase Ajo,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|wase ajo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13407959973,-8.3779842,120.3481908,Sambi,village,,Manggarai Barat,bbox,Q24641118,wilayah,manggarai barat,manggarai barat|sambi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13407959974,-8.3784647,120.3534025,Talang,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|talang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13407959975,-8.3808487,120.3753328,Lewo,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lewo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13407959976,-8.3810889,120.3776305,Munting,village,,Manggarai Barat,bbox,Q12499576,wilayah,manggarai barat,manggarai barat|munting,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13407959977,-8.3842491,120.3799842,Loce,village,,Manggarai Barat,bbox,Q24641120,wilayah,manggarai barat,manggarai barat|loce,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13572707239,-8.3530131,120.3647754,Wae Kuli,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|wae kuli,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13661185618,-8.3418605,120.373136,Wontong,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|wontong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13661185619,-8.333065,120.3726696,Meleng,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|meleng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13661185620,-8.3252844,120.3866256,Rengkus,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|rengkus,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13661185621,-8.3225411,120.3966041,Jati Putih,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|jati putih,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13661185622,-8.3293298,120.3909952,Rura,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|rura,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13661185625,-8.3728619,120.3841502,Lewo,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|lewo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13716221026,-8.3537828,120.3169708,Desa Nggalak,village,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|nggalak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13984334201,-8.8483065,120.2870504,Jose Home Stay & Cafe,,guest_house,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|jose home stay cafe,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13984380701,-8.496399,119.88104,Eastkomodoexplorer,,information,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|eastkomodoexplorer,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13984478001,-8.49946,119.882142,Wae Molas Hotel,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|wae molas hotel,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13984478003,-8.587429,119.986528,Mbore,hamlet,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|mbore,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13984609901,-8.612448,120.462773,Victory Hotel Ruteng,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|victory hotel ruteng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+14022294501,-8.4934058,119.8781554,Hotel Bajo,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|hotel bajo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+14023612901,-8.6120154,120.0231148,Cunca Plias - Point 1,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|cunca plias point 1,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+14023613001,-8.6123156,120.0230315,Cunca Plias - Point 2,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|cunca plias point 2,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+14023613101,-8.6132716,120.0220428,Cunca Plias - Point of view with bath,,viewpoint,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|cunca plias point of view with bath,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+14048795202,-8.8483096,120.286935,Jose Homestay & Café,,chalet,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|jose homestay caf,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+14110180681,-8.489935,119.876465,Labuan Bajo,suburb,,Manggarai Barat,bbox,Q19746098,wilayah,manggarai barat,manggarai barat|labuan bajo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+14110203631,-8.7097923,120.1678933,Lembor,town,,Manggarai Barat,bbox,Q4193068,wilayah,manggarai barat,manggarai barat|lembor,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+14110310547,-8.3121519,120.4898054,Reok,town,,Manggarai Barat,bbox,Q12508474,wilayah,manggarai barat,manggarai barat|reok,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+14110310548,-8.5096421,120.4926138,Cibal,town,,Manggarai Barat,bbox,Q11107016,wilayah,manggarai barat,manggarai barat|cibal,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+14110310549,-8.5886894,120.378923,Cancar,town,,Manggarai Barat,bbox,,wilayah,manggarai barat,manggarai barat|cancar,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+14124156001,-8.6106938,120.0221566,Cunca Plias,,information,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|cunca plias,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+14140621654,-8.7478713,120.4425276,DESA GARA (Desa Atas Awan),,museum,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|gara atas awan,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+14185609425,-8.7306514,120.3723951,Kampung adat Todo,,attraction,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|adat todo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+14211524358,-8.4810737,119.8835066,Ra Signature Komodo Labuan Bajo,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|ra signature komodo labuan bajo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+14331036391,-8.4949513,119.8906744,El Nipa Hotel,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|el nipa hotel,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+14420516201,-8.5307902,119.8785304,AMA Wela Living,,hotel,Manggarai Barat,bbox,,objek_wisata,manggarai barat,manggarai barat|ama wela living,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854798,-8.5599022,120.5898264,Wangkar Weli,village,,Manggarai,bbox,Q12524042,wilayah,manggarai,manggarai|wangkar weli,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854823,-8.6885284,120.5185155,Golo Ros,village,,Manggarai,bbox,Q24576981,wilayah,manggarai,manggarai|golo ros,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854831,-8.4571451,120.588564,Compang Necak,village,,Manggarai,bbox,Q24576179,wilayah,manggarai,manggarai|compang necak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854847,-8.5795605,120.5605125,Golo Nderu,village,,Manggarai,bbox,,wilayah,manggarai,manggarai|golo nderu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854875,-8.5948185,120.5929618,Ulu Wae,village,,Manggarai,bbox,Q12523176,wilayah,manggarai,manggarai|ulu wae,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854927,-8.7741981,120.5445928,Nanga Labang,village,,Manggarai,bbox,Q24576122,wilayah,manggarai,manggarai|nanga labang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854937,-8.3955357,120.5901699,Golo Nimbung,village,,Manggarai,bbox,Q24576184,wilayah,manggarai,manggarai|golo nimbung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854951,-8.5555814,120.5176547,Bea Waek,village,,Manggarai,bbox,Q12475478,wilayah,manggarai,manggarai|bea waek,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855004,-8.5571704,120.5321689,Gurung Turi,village,,Manggarai,bbox,Q19726121,wilayah,manggarai,manggarai|gurung turi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855096,-8.4188908,120.5038576,Golo Munga,village,,Manggarai,bbox,Q24576172,wilayah,manggarai,manggarai|golo munga,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855142,-8.6035352,120.5794075,Rende Nao,village,,Manggarai,bbox,Q12508436,wilayah,manggarai,manggarai|rende nao,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855172,-8.7834755,120.5028091,Bea Ngencung,village,,Manggarai,bbox,Q24576974,wilayah,manggarai,manggarai|bea ngencung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855188,-8.5810458,120.5299399,Bangka Kuleng,village,,Manggarai,bbox,Q17998835,wilayah,manggarai,manggarai|bangka kuleng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855199,-8.6554876,120.560883,Golo Loni,village,,Manggarai,bbox,Q24576988,wilayah,manggarai,manggarai|golo loni,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855239,-8.4487409,120.5529155,Compang Mekar,village,,Manggarai,bbox,Q24576181,wilayah,manggarai,manggarai|compang mekar,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855259,-8.6520659,120.6036341,Golo Lalong,village,,Manggarai,bbox,Q24576128,wilayah,manggarai,manggarai|golo lalong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855263,-8.5108935,120.5325408,Melo,village,,Manggarai,bbox,Q12497953,wilayah,manggarai,manggarai|melo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855307,-8.7169224,120.6162077,Ngampang Mas,village,,Manggarai,bbox,Q24576125,wilayah,manggarai,manggarai|ngampang mas,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855342,-8.6576138,120.5420609,Sano Lokon,village,,Manggarai,bbox,,wilayah,manggarai,manggarai|sano lokon,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855423,-8.530648,120.5661733,Watu Arus,village,,Manggarai,bbox,Q19745122,wilayah,manggarai,manggarai|watu arus,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855464,-8.743352,120.5031947,Satar Lahing,village,,Manggarai,bbox,Q24576976,wilayah,manggarai,manggarai|satar lahing,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855538,-8.361409,120.5620753,Golo Mangung,village,,Manggarai,bbox,Q24576175,wilayah,manggarai,manggarai|golo mangung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855592,-8.7223547,120.5560678,Sita,village,,Manggarai,bbox,Q24576991,wilayah,manggarai,manggarai|sita,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855595,-8.5011636,120.5041953,Pinggang,village,,Manggarai,bbox,Q12505600,wilayah,manggarai,manggarai|pinggang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855616,-8.5513949,120.5437346,Arus,village,,Manggarai,bbox,Q12472564,wilayah,manggarai,manggarai|arus,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855646,-8.4963719,120.5308413,Tengkulawar,village,,Manggarai,bbox,,wilayah,manggarai,manggarai|tengkulawar,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855649,-8.6468689,120.5823037,Golo Rutuk,village,,Manggarai,bbox,Q24576993,wilayah,manggarai,manggarai|golo rutuk,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855663,-8.719549,120.6451475,Paan Leleng,village,,Manggarai,bbox,Q12501663,wilayah,manggarai,manggarai|paan leleng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855670,-8.5269343,120.5815195,Benteng Rampas,village,,Manggarai,bbox,Q12475813,wilayah,manggarai,manggarai|benteng rampas,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855711,-8.6951825,120.6269179,Benteng Raja,village,,Manggarai,bbox,Q24576127,wilayah,manggarai,manggarai|benteng raja,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855736,-8.7056273,120.5958269,Gurung Liwut,village,,Manggarai,bbox,Q24576123,wilayah,manggarai,manggarai|gurung liwut,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855744,-8.4077579,120.5535528,Golo Rentung,village,,Manggarai,bbox,Q24576177,wilayah,manggarai,manggarai|golo rentung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855788,-8.7380425,120.5784092,Golo Kantar,village,,Manggarai,bbox,Q24576129,wilayah,manggarai,manggarai|golo kantar,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855801,-8.5730251,120.5693124,Pocolia,village,,Manggarai,bbox,,wilayah,manggarai,manggarai|pocolia,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855818,-8.6513832,120.5209762,Rondo Woing,village,,Manggarai,bbox,Q24576983,wilayah,manggarai,manggarai|rondo woing,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855853,-8.4781972,120.5570469,Tengku Leda,village,,Manggarai,bbox,Q24576169,wilayah,manggarai,manggarai|tengku leda,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855856,-8.7162447,120.5193727,Torok Golo,village,,Manggarai,bbox,Q24576978,wilayah,manggarai,manggarai|torok golo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855857,-8.6155938,120.5548842,Bangka Pau,village,,Manggarai,bbox,Q12474199,wilayah,manggarai,manggarai|bangka pau,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855858,-8.5896335,120.5569946,Nggalak Leleng,village,,Manggarai,bbox,Q19729732,wilayah,manggarai,manggarai|nggalak leleng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855878,-8.5931479,120.6115304,Ngkiong Dora,village,,Manggarai,bbox,Q12500602,wilayah,manggarai,manggarai|ngkiong dora,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855888,-8.7516965,120.6317707,Ruan,village,,Manggarai,bbox,Q12508973,wilayah,manggarai,manggarai|ruan,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855895,-8.5169529,120.5217347,Golo Ndari,village,,Manggarai,bbox,,wilayah,manggarai,manggarai|golo ndari,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855913,-8.4649025,120.5233278,Goreng Meni,village,,Manggarai,bbox,Q24576171,wilayah,manggarai,manggarai|goreng meni,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855923,-8.5041066,120.5756706,Watu Lanur,village,,Manggarai,bbox,Q12524241,wilayah,manggarai,manggarai|watu lanur,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855967,-8.4887868,120.6274598,Golo Wangkung,village,,Manggarai,bbox,Q19726005,wilayah,manggarai,manggarai|golo wangkung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855971,-8.5054652,120.5873082,Compang Wunis,village,,Manggarai,bbox,Q12479434,wilayah,manggarai,manggarai|compang wunis,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855977,-8.4252551,120.5932102,Golo Lembur,village,,Manggarai,bbox,Q24576178,wilayah,manggarai,manggarai|golo lembur,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856074,-8.4660208,120.6389677,Lada Mese,village,,Manggarai,bbox,Q26724344,wilayah,manggarai,manggarai|lada mese,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856158,-8.7657323,120.594445,Rana Loba,village,,Manggarai,bbox,Q24576134,wilayah,manggarai,manggarai|rana loba,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856167,-8.6025848,120.5080745,Golo Lobos,village,,Manggarai,bbox,Q25289644,wilayah,manggarai,manggarai|golo lobos,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856169,-8.3703729,120.5157055,Nampar Tabang,village,,Manggarai,bbox,Q24576173,wilayah,manggarai,manggarai|nampar tabang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856189,-8.8129055,120.6497642,Tanah Rata,village,,Manggarai,bbox,Q12519168,wilayah,manggarai,manggarai|tanah rata,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856190,-8.5128507,120.6317429,Golo Ngawan,village,,Manggarai,bbox,Q12484337,wilayah,manggarai,manggarai|golo ngawan,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856251,-8.6492372,120.6305136,Benteng Riwu,village,,Manggarai,bbox,Q24576124,wilayah,manggarai,manggarai|benteng riwu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856252,-8.507271,120.5555799,Leong,village,,Manggarai,bbox,Q12494534,wilayah,manggarai,manggarai|leong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856264,-8.5264288,120.5270909,Lenang,village,,Manggarai,bbox,,wilayah,manggarai,manggarai|lenang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856278,-8.6593643,120.6174965,Poco Rii,village,,Manggarai,bbox,Q24576130,wilayah,manggarai,manggarai|poco rii,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856317,-8.809591,120.6234264,Kota Ndora,village,,Manggarai,bbox,Q24576133,wilayah,manggarai,manggarai|kota ndora,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856318,-8.5347177,120.5434748,Pocong,village,,Manggarai,bbox,Q25289657,wilayah,manggarai,manggarai|pocong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856330,-8.5428705,120.570322,Rengkam,village,,Manggarai,bbox,Q12508462,wilayah,manggarai,manggarai|rengkam,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856377,-8.7396332,120.6183704,Rana Masak,village,,Manggarai,bbox,Q24576126,wilayah,manggarai,manggarai|rana masak,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856394,-8.5595034,120.6303879,Satar Nawang,village,,Manggarai,bbox,Q19731957,wilayah,manggarai,manggarai|satar nawang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856405,-8.5512858,120.5664001,Tango Molas,village,,Manggarai,bbox,Q12519324,wilayah,manggarai,manggarai|tango molas,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856480,-8.6064406,120.5381441,Mando Sawu,village,,Manggarai,bbox,,wilayah,manggarai,manggarai|mando sawu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856527,-8.5347082,120.524256,Compang Laho,village,,Manggarai,bbox,Q12479433,wilayah,manggarai,manggarai|compang laho,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856553,-8.5385225,120.5553185,Golo Lero,village,,Manggarai,bbox,Q19726000,wilayah,manggarai,manggarai|golo lero,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856717,-8.4810289,120.5434107,Compang Deru,village,,Manggarai,bbox,Q24576182,wilayah,manggarai,manggarai|compang deru,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856814,-8.699889,120.5773337,Golo Meleng,village,,Manggarai,bbox,Q24576995,wilayah,manggarai,manggarai|golo meleng,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4491502892,-8.8124295,120.6061456,Hotel Krishna,,hotel,Manggarai,bbox,,objek_wisata,manggarai,manggarai|hotel krishna,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4491545290,-8.8163616,120.5846978,Cepi Watu Beach,,attraction,Manggarai,bbox,,objek_wisata,manggarai,manggarai|cepi watu beach,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4910423123,-8.6358225,120.5601246,View over the lake (behind wall),,viewpoint,Manggarai,bbox,,objek_wisata,manggarai,manggarai|view over the lake behind wall,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4961285022,-8.6565253,120.5615169,huge rice field terrasse,,attraction,Manggarai,bbox,,objek_wisata,manggarai,manggarai|huge rice field terrasse,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4961289621,-8.6774973,120.5646277,Huge rice field terrasse,,attraction,Manggarai,bbox,,objek_wisata,manggarai,manggarai|huge rice field terrasse,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4961289622,-8.6566618,120.5612346,View point on huge rice field terrasse,,viewpoint,Manggarai,bbox,,objek_wisata,manggarai,manggarai|view point on huge rice field terrasse,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5121009421,-8.809567,120.6070493,Kasih Sayang,,hotel,Manggarai,bbox,,objek_wisata,manggarai,manggarai|kasih sayang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5603611821,-8.6359917,120.5598444,Monkey Forest,,attraction,Manggarai,bbox,,objek_wisata,manggarai,manggarai|monkey forest,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+10031009618,-8.8354563,120.6140431,Beach,,attraction,Manggarai,bbox,,objek_wisata,manggarai,manggarai|beach,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+10031009817,-8.836552,120.6143103,Cave,,attraction,Manggarai,bbox,,objek_wisata,manggarai,manggarai|cave,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+10245845778,-8.8151518,120.6113057,Hotel Primadona,,hotel,Manggarai,bbox,,objek_wisata,manggarai,manggarai|hotel primadona,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+10245911668,-8.8155888,120.608347,Hotel Charisma,,hotel,Manggarai,bbox,,objek_wisata,manggarai,manggarai|hotel charisma,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+11476352728,-8.5736126,120.6265874,"Wuas,Desa Rende Nao",hamlet,,Manggarai,bbox,,wilayah,manggarai,manggarai|wuas rende nao,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13984578901,-8.71656,120.63606,Wano,hamlet,,Manggarai,bbox,,wilayah,manggarai,manggarai|wano,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13984582701,-8.64344,120.62941,Wuas,hamlet,,Manggarai,bbox,,wilayah,manggarai,manggarai|wuas,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13984583701,-8.68014,120.5645,Wakas,hamlet,,Manggarai,bbox,,wilayah,manggarai,manggarai|wakas,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+701219789,-8.791575,120.974579,Edelweis,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|edelweis,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+701219793,-8.7867854,120.9710115,Kembang,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|kembang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+701219795,-8.7887651,120.9749276,Sehati,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|sehati,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+701219798,-8.7880628,120.9751635,Bintang Wisata,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|bintang wisata,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+701219800,-8.7887996,120.9781247,Elizabeth,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|elizabeth,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+701219802,-8.782976,120.9717922,Ariesta,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|ariesta,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854772,-8.4141162,120.7056637,Nanga Mbaling,village,,Manggarai Timur,bbox,Q26724346,wilayah,manggarai timur,manggarai timur|nanga mbaling,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854805,-8.8359514,120.7415506,Watu Nggene,village,,Manggarai Timur,bbox,Q19745125,wilayah,manggarai timur,manggarai timur|watu nggene,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854806,-8.6388671,120.7860171,Paan Waru,village,,Manggarai Timur,bbox,Q24577710,wilayah,manggarai timur,manggarai timur|paan waru,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854821,-8.551668,120.6776361,Rana Mese,village,,Manggarai Timur,bbox,Q12507868,wilayah,manggarai timur,manggarai timur|rana mese,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854838,-8.8131882,120.846295,Aimere,village,,Manggarai Timur,bbox,Q12471002,wilayah,manggarai timur,manggarai timur|aimere,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854851,-8.5728203,120.7897079,Golo Linus,village,,Manggarai Timur,bbox,Q24577711,wilayah,manggarai timur,manggarai timur|golo linus,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854864,-8.4721469,120.9571062,R I A,village,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|r i a,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854866,-8.7142544,120.87592,Waewea,village,,Manggarai Timur,bbox,Q12523833,wilayah,manggarai timur,manggarai timur|waewea,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854882,-8.8387468,120.9436862,Beja,village,,Manggarai Timur,bbox,Q12475551,wilayah,manggarai timur,manggarai timur|beja,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854904,-8.5381906,120.8910385,Lanamai,village,,Manggarai Timur,bbox,Q19728253,wilayah,manggarai timur,manggarai timur|lanamai,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854906,-8.7437052,120.6633268,Pong Ruan,village,,Manggarai Timur,bbox,Q19731040,wilayah,manggarai timur,manggarai timur|pong ruan,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854941,-8.8672568,120.8945966,Sebowuli,village,,Manggarai Timur,bbox,Q19732539,wilayah,manggarai timur,manggarai timur|sebowuli,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854955,-8.4867374,120.6930077,Sisir,village,,Manggarai Timur,bbox,Q24576883,wilayah,manggarai timur,manggarai timur|sisir,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854958,-8.5795833,120.8341156,Sangan Kalo,village,,Manggarai Timur,bbox,Q24577703,wilayah,manggarai timur,manggarai timur|sangan kalo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271854999,-8.3174129,120.5080415,Satar Punda,village,,Manggarai Timur,bbox,Q24576174,wilayah,manggarai timur,manggarai timur|satar punda,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855005,-8.5454313,120.699895,Haju Ngendong,village,,Manggarai Timur,bbox,Q24576884,wilayah,manggarai timur,manggarai timur|haju ngendong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855008,-8.4540993,120.6997573,Rana Kulan,village,,Manggarai Timur,bbox,Q24576877,wilayah,manggarai timur,manggarai timur|rana kulan,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855089,-8.8938659,120.9082131,Warupele I,village,,Manggarai Timur,bbox,Q12524165,wilayah,manggarai timur,manggarai timur|warupele i,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855120,-8.4771587,120.7767625,Golo Lebo,village,,Manggarai Timur,bbox,Q24576880,wilayah,manggarai timur,manggarai timur|golo lebo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855169,-8.8176981,120.6792035,Bamo,village,,Manggarai Timur,bbox,Q12473918,wilayah,manggarai timur,manggarai timur|bamo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855210,-8.7629321,120.6592699,Lembur,village,,Manggarai Timur,bbox,Q12494431,wilayah,manggarai timur,manggarai timur|lembur,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855252,-8.3730898,120.9658196,Sambinasi,village,,Manggarai Timur,bbox,Q12511794,wilayah,manggarai timur,manggarai timur|sambinasi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855355,-8.6716178,120.6506999,Mokel,village,,Manggarai Timur,bbox,Q12498868,wilayah,manggarai timur,manggarai timur|mokel,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855489,-8.7912542,120.9741954,Tanalodu,village,,Manggarai Timur,bbox,Q12519196,wilayah,manggarai timur,manggarai timur|tanalodu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855540,-8.5003548,120.6700545,Buti,village,,Manggarai Timur,bbox,Q12478059,wilayah,manggarai timur,manggarai timur|buti,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855623,-8.6872112,120.7361462,Golo Nderu,village,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|golo nderu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855635,-8.5294912,120.7378612,Tiwu Kondo,village,,Manggarai Timur,bbox,Q24576888,wilayah,manggarai timur,manggarai timur|tiwu kondo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855638,-8.6330107,120.7066564,Sipi,village,,Manggarai Timur,bbox,Q24577704,wilayah,manggarai timur,manggarai timur|sipi,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855718,-8.7604115,120.9949447,Faobata,village,,Manggarai Timur,bbox,Q12482782,wilayah,manggarai timur,manggarai timur|faobata,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855725,-8.8064801,120.9953355,Mangulewa,village,,Manggarai Timur,bbox,Q12496706,wilayah,manggarai timur,manggarai timur|mangulewa,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855726,-8.3963465,120.7917374,Nanga Mbaur,village,,Manggarai Timur,bbox,Q26753917,wilayah,manggarai timur,manggarai timur|nanga mbaur,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855729,-8.5043154,120.9917842,Ngara,village,,Manggarai Timur,bbox,Q12500480,wilayah,manggarai timur,manggarai timur|ngara,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855784,-8.8961474,120.9475963,Manubhara,village,,Manggarai Timur,bbox,Q19728845,wilayah,manggarai timur,manggarai timur|manubhara,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855785,-8.7795348,120.7185459,Komba,village,,Manggarai Timur,bbox,Q12492060,wilayah,manggarai timur,manggarai timur|komba,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855793,-8.7900132,120.9660024,Bajawa A,village,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|bajawa a,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855799,-8.5845256,120.67722,Compang Congkar,village,,Manggarai Timur,bbox,Q12479432,wilayah,manggarai timur,manggarai timur|compang congkar,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855805,-8.5173406,120.6926818,Lengko Namut,village,,Manggarai Timur,bbox,Q24576876,wilayah,manggarai timur,manggarai timur|lengko namut,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855811,-8.860095,120.865978,F O A,village,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|f o a,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855812,-8.418276,120.9750472,Latung,village,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|latung,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855817,-8.7837193,120.695559,Rongga Koe,village,,Manggarai Timur,bbox,Q12508896,wilayah,manggarai timur,manggarai timur|rongga koe,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855823,-8.7733381,120.9244955,Beiwali,village,,Manggarai Timur,bbox,Q17999219,wilayah,manggarai timur,manggarai timur|beiwali,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855829,-8.6923632,120.9526572,Genamere,village,,Manggarai Timur,bbox,Q24705757,wilayah,manggarai timur,manggarai timur|genamere,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855912,-8.5533855,120.7577673,Golo Munde,village,,Manggarai Timur,bbox,Q24576879,wilayah,manggarai timur,manggarai timur|golo munde,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855915,-8.5805002,120.7588366,Gising,village,,Manggarai Timur,bbox,Q24577705,wilayah,manggarai timur,manggarai timur|gising,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855921,-8.7635995,120.7386615,Rana Kolong,village,,Manggarai Timur,bbox,Q12507866,wilayah,manggarai timur,manggarai timur|rana kolong,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855969,-8.7887832,120.9704868,Kisanata,village,,Manggarai Timur,bbox,Q12491776,wilayah,manggarai timur,manggarai timur|kisanata,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271855979,-8.6886471,120.912705,Uluwae,village,,Manggarai Timur,bbox,Q12523186,wilayah,manggarai timur,manggarai timur|uluwae,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856004,-8.3449871,120.625119,Lencur,village,,Manggarai Timur,bbox,Q24576180,wilayah,manggarai timur,manggarai timur|lencur,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856010,-8.4109143,120.8991635,Golo Lijun,village,,Manggarai Timur,bbox,Q24576882,wilayah,manggarai timur,manggarai timur|golo lijun,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856039,-8.8719797,120.9751306,Dariwali,village,,Manggarai Timur,bbox,Q19725221,wilayah,manggarai timur,manggarai timur|dariwali,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856064,-8.770268,120.8710777,Keligejo,village,,Manggarai Timur,bbox,Q19738308,wilayah,manggarai timur,manggarai timur|keligejo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856089,-8.6676115,120.8194732,Nanga Meje,village,,Manggarai Timur,bbox,Q24577709,wilayah,manggarai timur,manggarai timur|nanga meje,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856147,-8.4930985,120.7314637,Biting,village,,Manggarai Timur,bbox,Q24576887,wilayah,manggarai timur,manggarai timur|biting,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856201,-8.3052146,120.5953276,Satar Padut,village,,Manggarai Timur,bbox,Q24576176,wilayah,manggarai timur,manggarai timur|satar padut,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856260,-8.6079155,120.819825,Langgasai,village,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|langgasai,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856324,-8.7931608,120.9702577,Ubedolumolo,village,,Manggarai Timur,bbox,Q12522899,wilayah,manggarai timur,manggarai timur|ubedolumolo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856364,-8.5874824,120.7264287,Teno Mese,village,,Manggarai Timur,bbox,Q24577707,wilayah,manggarai timur,manggarai timur|teno mese,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856367,-8.5408948,120.7218763,Rana Gapang,village,,Manggarai Timur,bbox,Q24576886,wilayah,manggarai timur,manggarai timur|rana gapang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856372,-8.8182646,120.9374915,Bomari,village,,Manggarai Timur,bbox,Q12476880,wilayah,manggarai timur,manggarai timur|bomari,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856401,-8.7594667,120.7857219,Gunung Mute,village,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|gunung mute,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856411,-8.8344584,120.9539196,B E L A,village,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|b e l a,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856423,-8.677237,120.6841372,Rana Mbeling,village,,Manggarai Timur,bbox,Q12507867,wilayah,manggarai timur,manggarai timur|rana mbeling,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856429,-8.5318287,120.8027078,Lempang Paji,village,,Manggarai Timur,bbox,Q24577701,wilayah,manggarai timur,manggarai timur|lempang paji,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856470,-8.4865656,120.8710147,Legur Lai,village,,Manggarai Timur,bbox,Q24576885,wilayah,manggarai timur,manggarai timur|legur lai,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856487,-8.7376166,120.7011455,Mbengan,village,,Manggarai Timur,bbox,Q19729066,wilayah,manggarai timur,manggarai timur|mbengan,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856502,-8.6135541,120.9144096,Benteng Tawa,village,,Manggarai Timur,bbox,Q17999309,wilayah,manggarai timur,manggarai timur|benteng tawa,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856522,-8.7866252,120.9737639,Ngedukelu,village,,Manggarai Timur,bbox,Q12500532,wilayah,manggarai timur,manggarai timur|ngedukelu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856536,-8.7619302,120.9303806,Wawowae,village,,Manggarai Timur,bbox,Q12524325,wilayah,manggarai timur,manggarai timur|wawowae,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856545,-8.3842868,120.658591,Nanga Baras,village,,Manggarai Timur,bbox,Q12500024,wilayah,manggarai timur,manggarai timur|nanga baras,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856616,-8.7240613,120.6699179,Golo Tolang,village,,Manggarai Timur,bbox,Q19726004,wilayah,manggarai timur,manggarai timur|golo tolang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856677,-8.7754313,120.9426216,Jawameze,village,,Manggarai Timur,bbox,Q12487616,wilayah,manggarai timur,manggarai timur|jawameze,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856697,-8.7613462,120.9688441,Lebijaga,village,,Manggarai Timur,bbox,Q12494255,wilayah,manggarai timur,manggarai timur|lebijaga,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856713,-8.8649703,120.8704842,Paupaga,village,,Manggarai Timur,bbox,Q12503832,wilayah,manggarai timur,manggarai timur|paupaga,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856735,-8.6051662,120.7048995,Golo Wuas,village,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|golo wuas,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856741,-8.5626613,120.963351,Wolomeze,village,,Manggarai Timur,bbox,Q19745249,wilayah,manggarai timur,manggarai timur|wolomeze,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856747,-8.3457994,120.7604213,Pota,village,,Manggarai Timur,bbox,Q12506276,wilayah,manggarai timur,manggarai timur|pota,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856751,-8.8426707,120.8769886,Aimere Timur,village,,Manggarai Timur,bbox,Q12471001,wilayah,manggarai timur,manggarai timur|aimere timur,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856757,-8.693895,120.9827081,Inegena,village,,Manggarai Timur,bbox,Q19726551,wilayah,manggarai timur,manggarai timur|inegena,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856808,-8.7855442,120.9716183,Trikora,village,,Manggarai Timur,bbox,Q12522347,wilayah,manggarai timur,manggarai timur|trikora,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1271856817,-8.6337378,120.6614762,Golomeni,village,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|golomeni,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1310082368,-8.8747412,120.9842223,Luba,village,,Manggarai Timur,bbox,Q19746148,wilayah,manggarai timur,manggarai timur|luba,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+1310083622,-8.8778855,120.9858968,Bena,village,,Manggarai Timur,bbox,Q24577996,wilayah,manggarai timur,manggarai timur|bena,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+2626058139,-8.7916836,120.9751098,Korina,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|korina,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+2629377086,-8.7863108,120.9752511,Johny,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|johny,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+2649309123,-8.8972193,120.9982465,Jerebu'u,village,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|jerebu u,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+2653295333,-8.7860667,120.9731105,Virgo,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|virgo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+2653295354,-8.7863264,120.9728262,Kambera,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|kambera,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+2653295372,-8.7863158,120.9724775,Nusantara,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|nusantara,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+2653295380,-8.7860031,120.97222,Anggrek,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|anggrek,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3748200703,-8.7936267,120.9738332,Hotel Happy Happy,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|hotel happy happy,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3900796913,-8.8607415,120.9714296,Watumeze,hamlet,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|watumeze,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3900796915,-8.8893838,120.9167576,Leke,hamlet,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|leke,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3900796936,-8.8931467,120.9246412,Mashilewa,hamlet,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|mashilewa,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3900796993,-8.8913893,120.921761,Watu,village,,Manggarai Timur,bbox,Q12524239,wilayah,manggarai timur,manggarai timur|watu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+3998847221,-8.7909191,120.9720387,Nusantara 2,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|nusantara 2,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4167154328,-8.7917948,120.9739848,Lucas,,guest_house,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|lucas,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4167158058,-8.7923608,120.9748794,Madja Edelweis Homestay,,guest_house,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|madja edelweis homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4173703389,-8.8956188,120.9906956,Gurusina Traditional Village,,viewpoint,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|gurusina traditional village,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4458900791,-8.8448775,120.8570289,Agogo Lodging,,guest_house,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|agogo lodging,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4807024821,-8.7931208,120.9749461,Marselino Homestay,,guest_house,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|marselino homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4810808421,-8.7919217,120.9739078,Homestay Dagalos,,guest_house,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|homestay dagalos,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4837716221,-8.8393492,120.8026502,Mbalata Beach Cottage,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|mbalata beach cottage,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4881177721,-8.8312306,120.8466808,Belaraghi Starting Point,,attraction,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|belaraghi starting point,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4933478925,-8.8070062,120.9767593,Villa Silverin,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|villa silverin,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4933479026,-8.8776313,120.9858255,Bena traditional village,,attraction,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|bena traditional village,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+4962853421,-8.7964161,120.9766131,New Bintang,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|new bintang,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5023349923,-8.7916885,120.9738374,Sunflower Homestay,,guest_house,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|sunflower homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5140836423,-8.8438846,120.8567678,Agogo Lodging,,guest_house,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|agogo lodging,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5152758322,-8.7857343,120.9734076,Sanian,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|sanian,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5334561322,-8.8383369,120.8544056,Penginapan Bata Bahari,,guest_house,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|penginapan bata bahari,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5544121321,-8.8787569,120.9848834,Start of path to Tololela traditional village,,attraction,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|start of path to tololela traditional village,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5596523522,-8.8645259,120.97299,Start of Mt. Inerie,,attraction,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|start of mt inerie,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5610468878,-8.3781505,120.9023808,4 pohon,,guest_house,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|4 pohon,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5630296921,-8.8487025,120.9576569,Inerie viewpoint,,viewpoint,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|inerie viewpoint,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5630296922,-8.7936249,120.9753044,Kristian Homestay,,guest_house,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|kristian homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5639691321,-8.8305967,120.9599691,Sebastian's house homestay,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|sebastian s house homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5668113094,-8.807927,120.8853145,Belaraghi Village,,attraction,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|belaraghi village,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5677831821,-8.7375765,120.9747354,Wawo Muda Lakes viewpoint,,viewpoint,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|wawo muda lakes viewpoint,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5694521137,-8.7622708,120.9586364,Beginning of trail to Wawomudha lakes,,attraction,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|beginning of trail to wawomudha lakes,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5710715722,-8.8639602,120.9947142,Manulalu View Point,,attraction,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|manulalu view point,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5761235641,-8.8939381,120.9827399,Tololela,village,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|tololela,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5761236356,-8.8960644,120.9910341,Gurusina,village,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|gurusina,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5829164887,-8.8636486,120.9728115,Start of the path to Inerie,,attraction,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|start of the path to inerie,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5834256287,-8.7789315,120.9686999,Maia Homestay,,hostel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|maia homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5867957485,-8.8931959,120.982319,Tololela village,,attraction,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|tololela village,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5893704697,-8.7926077,120.9746829,Queen,,guest_house,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|queen,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5951138086,-8.8358196,120.979376,Wolo Bobo Sunset Viewpoint,,viewpoint,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|wolo bobo sunset viewpoint,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+5951172285,-8.8334963,120.9816331,Wolo Bobo Viewpoint,,viewpoint,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|wolo bobo viewpoint,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6006240485,-8.79217,120.9742878,Cinnamon,,guest_house,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|cinnamon,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6012051385,-8.7923705,120.9745006,Vernando Homestay,,guest_house,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|vernando homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6180703686,-8.8937423,120.9830887,Traditional village Tololela,,viewpoint,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|traditional village tololela,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6950111985,-8.896266,120.9901253,"Road to Tololela goes up here, follow concrete road for 10min until you reach the village",,viewpoint,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|road to tololela goes up here follow concrete road for 10min until you reach the village,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+6952929485,-8.3856516,120.9834268,Awesome view on the islands,,viewpoint,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|awesome view on the islands,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+7025555943,-8.8638181,120.9945693,Manulalu bed & breakfast,,camp_site,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|manulalu bed breakfast,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+7119749089,-8.7880273,120.9353241,Patung Bunda Maria Ratu,,artwork,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|patung bunda maria ratu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+7148345185,-8.7629944,120.9630925,Parking for motorbike,,attraction,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|parking for motorbike,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+7188988917,-8.866695,120.991645,Manulalu Jungle,,guest_house,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|manulalu jungle,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+7311984685,-8.7602125,120.9572729,Way to wawo mudha 20.03.2020,,information,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|way to wawo mudha 20 03 2020,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+8048942003,-8.8275602,120.8100047,Waelengga,town,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|waelengga,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+9249504393,-8.6783544,120.9537219,Watukapu,village,,Manggarai Timur,bbox,Q12524263,wilayah,manggarai timur,manggarai timur|watukapu,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+9989275908,-8.548055,120.6545542,Urung Dora,village,,Manggarai Timur,bbox,Q24577306,wilayah,manggarai timur,manggarai timur|urung dora,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+9998814217,-8.8398487,120.8547886,Market,,attraction,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|market,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+9998829717,-8.8413237,120.8560959,Watch Pentjak Silat practice on sunday morning 11 - 12,,attraction,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|watch pentjak silat practice on sunday morning 11 12,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+9998881317,-8.8303743,120.8334429,Gemo Beach Cottages,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|gemo beach cottages,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+11204995013,-8.836836,120.9832019,Camping Ground Wolo Bobo,,camp_site,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|camping ground wolo bobo,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+11903388900,-8.3673239,120.9545922,LOCA LOBO LODGES,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|loca lobo lodges,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+11932000869,-8.8429251,120.9494559,Bukit Avatar,,viewpoint,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|bukit avatar,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12145218603,-8.8452127,120.8570429,Fadilah Homestay,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|fadilah homestay,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+12215425894,-8.7918781,120.9747788,Korina Hotel,,hotel,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|korina hotel,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13429828320,-8.8758346,120.9608744,Nice Picnic spot,,viewpoint,Manggarai Timur,bbox,,objek_wisata,manggarai timur,manggarai timur|nice picnic spot,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13984553801,-8.80378,120.79966,Lete,hamlet,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|lete,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat
+13984554601,-8.71093,120.68061,Rana Mbata,village,,Manggarai Timur,bbox,,wilayah,manggarai timur,manggarai timur|rana mbata,,,,,,,,,,,,,,,,,,,,,,,,tidak_tercatat

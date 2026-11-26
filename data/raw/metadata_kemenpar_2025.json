@@ -1,0 +1,10 @@
+{
+  "nama_dataset": "Jumlah Desa Wisata/ Destinasi dengan Penerapan Standar Pariwisata Berkelanjutan Tahun 2025",
+  "portal": "https://katalogdata.kemenpar.go.id/dataset/jumlah-desa-wisata-berkelanjutan-tersertifikasi-tahun-2025",
+  "api_endpoint": "https://katalogdata.kemenpar.go.id/api/3/action/datastore_search",
+  "resource_id": "0119776f-6fbd-4961-ac5d-5039d4336b1a",
+  "jumlah_record_diunduh": 10,
+  "waktu_pengambilan_utc": "2026-11-26T19:17:16.016827+00:00",
+  "status": "data aktual dari API resmi Kemenparekraf",
+  "catatan": "Tidak ada record yang dibuat, direkayasa, atau diisi dengan data dummy. Jumlah baris mengikuti record yang tersedia pada resource saat pengambilan."
+}
