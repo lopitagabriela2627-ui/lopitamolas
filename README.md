@@ -20,16 +20,31 @@ Proyek ini mengumpulkan dan mengintegrasikan data terkait wilayah dan objek wisa
 
 ```text
 .
-├── UTS_DAM_2501010326.ipynb
-├── README.md
+UTS-DAM/
 ├── data/
-│   ├── raw/        # Data mentah dari sumber
-│   ├── processed/ # Data yang telah dibersihkan
-│   └── output/    # Dataset terintegrasi dan metadata
+│   ├── raw/
+│   │   ├── osm_overpass_manggarai_barat.json
+│   │   ├── osm_overpass_manggarai.json
+│   │   ├── osm_overpass_manggarai_timur.json
+│   │   ├── wikipedia_kab_manggarai_barat.html
+│   │   ├── wikipedia_kab_manggarai.html
+│   │   ├── wikipedia_kab_manggarai_timur.html
+│   │   └── robots_id_wikipedia.txt
+│   │
+│   ├── processed/
+│   │   ├── osm_manggarai_raya_bersih.csv
+│   │   └── wikipedia_kecamatan_manggarai_raya.csv
+│   │
+│   └── output/
+│       ├── osm_manggarai_raya_gabungan.json
+│       ├── desa_wisata_manggarai_raya_terintegrasi.csv
+│       ├── desa_wisata_manggarai_raya_terintegrasi.json
+│       ├── metadata.json
+│       └── laporan_dataset_manggarai_raya.html
+│
 └── docs/
     ├── provenance.md
-    └── data_ethics_checklist.md
-```
+    └── data_ethics_checklist.md```
 
 ## Upload ke GitHub
 
