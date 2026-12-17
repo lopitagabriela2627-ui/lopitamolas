@@ -1,8 +1,8 @@
 {
-  "judul": "Dataset Terintegrasi Desa Wisata Manggarai Raya (Manggarai, Manggarai Timur, Manggarai Barat)",
+  "judul": "Inventarisasi Objek dan Entitas Pariwisata Manggarai Raya",
   "dibuat": "2026-11-26",
   "jumlah_baris": 911,
-  "jumlah_kolom": 36,
+  "jumlah_kolom": 15,
   "kolom": [
     "osm_id",
     "lat",
@@ -16,30 +16,9 @@
     "kategori",
     "key_kab",
     "key_desa",
-    "_id",
-    "tahun_awal_sertifikasi",
-    "desa_wisata",
-    "kode_desa_kelurahan",
-    "desa_kelurahan",
-    "kode_kecamatan",
-    "kecamatan",
-    "kode_kabupaten_kota",
-    "kabupaten_kota",
-    "kode_provinsi",
-    "provinsi",
-    "masa_berlaku",
-    "key_kab_kemenpar",
-    "kabupaten_kemenpar",
-    "key_kecamatan",
-    "kode_kemendagri",
-    "kecamatan_wiki",
-    "jumlah_kelurahan",
-    "jumlah_desa",
-    "status",
-    "daftar_desa/kelurahan",
-    "kabupaten_wiki",
-    "key_kab_wiki",
-    "status_desa_wisata_kemenpar"
+    "jumlah_kecamatan_administratif",
+    "jumlah_desa_administratif",
+    "jumlah_kelurahan_administratif"
   ],
   "kunci_merge": [
     "key_kecamatan",
@@ -95,5 +74,12 @@
       "md5": "7a790b0f071d15a696688e96036810f9"
     }
   ],
-  "md5_output": "f0053bfcdb997550bd62ff726f53ba48"
+  "kunci_penggabungan": "key_kab (tingkat kabupaten), ringkasan administrasi satu baris per kabupaten, validate=m:1",
+  "catatan_keterbatasan": [
+    "Dataset Kementerian Pariwisata yang diunduh berisi 10 record dan tidak memiliki record dari tiga kabupaten Manggarai Raya.",
+    "Data OSM merupakan objek/entitas yang dipetakan, bukan seluruhnya desa wisata tersertifikasi.",
+    "Jumlah kecamatan, desa, dan kelurahan merupakan ringkasan administratif per kabupaten, bukan atribut kecamatan untuk setiap objek OSM.",
+    "Data OSM berbasis bounding box sehingga batas wilayah dan relevansi setiap objek perlu ditinjau."
+  ],
+  "catatan_md5_output": "MD5 dataset final harus dihitung ulang dari file keluaran setelah notebook dijalankan."
 }
