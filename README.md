@@ -1,84 +1,72 @@
-# Akuisisi dan Pengelolaan Data Desa Wisata Manggarai Raya
+# Inventarisasi Objek dan Entitas Pariwisata Manggarai Raya
+
 ## Identitas Mahasiswa & Mata Kuliah
-* Nama: Gabriela Arnaiz Lopita
-* NIM: 2501010326
-* Email: 2501010326@instiki.ac.id
-* Mata Kuliah: Akuisisi dan Manajemen Data (BIFP-243)
-* Dosen Pengampu: Dr. I Gede Totok Suryawan, S.Kom., M.T.
-* Sektor: Pariwisata dan Kebudayaan (Labuan Bajo, Kabupaten Manggarai Barat, NTT)
+- Nama: Gabriela Arnaiz Lopita
+- NIM: 2501010326
+- Program Studi: Informatika
+- Mata Kuliah: Akuisisi dan Manajemen Data (BIFP-243)
+- Dosen Pengampu: Dr. I Gede Totok Suryawan, S.Kom., M.T.
+- Cakupan: Kabupaten Manggarai Barat, Manggarai, dan Manggarai Timur, NTT.
 
-## Deskripsi
+## Deskripsi Proyek
+Proyek ini mengakuisisi dan mengintegrasikan inventarisasi objek serta entitas yang dipetakan di OpenStreetMap untuk wilayah Manggarai Raya. Data pendukung berupa tabel administrasi kecamatan dari Wikipedia bahasa Indonesia dan dataset Desa Wisata Berkelanjutan Tersertifikasi 2025 dari Kementerian Pariwisata.
 
-Proyek ini mengumpulkan dan mengintegrasikan data terkait wilayah dan objek wisata di Manggarai Raya, yang mencakup Kabupaten Manggarai Barat, Manggarai, dan Manggarai Timur. Proses akuisisi menggunakan dataset resmi Kementerian Pariwisata, data OpenStreetMap melalui Overpass API, serta tabel administratif dari Wikipedia bahasa Indonesia.
+**Catatan:** dataset utama merupakan inventarisasi objek/entitas OSM. Data tersebut bukan daftar resmi desa wisata atau daftar objek wisata tersertifikasi.
 
-Wilayah penelitian meliputi:
-- Kabupaten Manggarai Barat
-- Kabupaten Manggarai
-- Kabupaten Manggarai Timur
-1. Mengumpulkan data objek atau tempat wisata di Manggarai Raya.
-2. Membersihkan dan menyiapkan data agar dapat dianalisis.
-3. Menggabungkan informasi dari beberapa sumber.
-4. Mengidentifikasi persebaran dan karakteristik data wisata.
-5. Mendokumentasikan sumber serta keterbatasan data.
-Data diakses melalui Katalog Data Kementerian Pariwisata.
-- Portal: https://katalogdata.kemenpar.go.id/
-- API: https://katalogdata.kemenpar.go.id/api/3/action
-- Resource ID: 0119776f-6fbd-4961-ac5d-5039d4336b1a
-Pengambilan data dilakukan melalui CKAN API menggunakan resource_show dan datastore_search.
+## Sumber Data
+1. **OpenStreetMap melalui Overpass API** — https://www.openstreetmap.org/ dan https://overpass-api.de/api/interpreter. Lisensi ODbL 1.0; atribusi kepada OpenStreetMap contributors.
+2. **Kementerian Pariwisata** — https://katalogdata.kemenpar.go.id/dataset/jumlah-desa-wisata-berkelanjutan-tersertifikasi-tahun-2025. Resource ID: `0119776f-6fbd-4961-ac5d-5039d4336b1a`. Data yang berhasil diunduh berjumlah 10 record; tidak ditemukan record dari Manggarai Raya. Ini tidak membuktikan bahwa wilayah tersebut tidak memiliki desa wisata.
+3. **Wikipedia bahasa Indonesia** — tabel administrasi dari:
+   - https://id.wikipedia.org/wiki/Kabupaten_Manggarai_Barat
+   - https://id.wikipedia.org/wiki/Kabupaten_Manggarai
+   - https://id.wikipedia.org/wiki/Kabupaten_Manggarai_Timur
+   Lisensi CC BY-SA 4.0.
 
-Catatan: Pada salah satu eksekusi, data nasional yang berhasil diperoleh berjumlah 10 baris dan belum ditemukan data yang cocok dengan wilayah Manggarai Raya. Hal ini tidak membuktikan bahwa wilayah tersebut tidak memiliki desa wisata.
-Data objek wisata dikumpulkan melalui OpenStreetMap menggunakan Overpass API.
-- OpenStreetMap: https://www.openstreetmap.org/
-- Overpass API: https://overpass-api.de/
-Data ini merupakan data pemetaan terbuka berbasis kontribusi pengguna dan tidak otomatis menunjukkan status resmi suatu desa wisata.
-Wikipedia digunakan untuk memperoleh informasi administratif berupa daftar kecamatan dan desa/kelurahan.
+## Tahapan Transformasi dan Integrasi
+1. Menyimpan respons API dan halaman HTML asli di `data/raw/` tanpa mengubah isi mentah.
+2. Mengekstrak elemen JSON OSM menjadi tabel.
+3. Membersihkan nama, koordinat, kategori, dan informasi kabupaten.
+4. Mengekstrak tabel administrasi kecamatan dari halaman Wikipedia.
+5. Meringkas data administrasi menjadi satu baris per kabupaten.
+6. Menggabungkan data OSM dengan ringkasan administrasi memakai kunci kabupaten yang dinormalisasi dan `validate="m:1"`. Penggabungan kecamatan tidak dipaksakan karena sumber OSM tidak menyediakan kecocokan kecamatan yang konsisten.
+7. Memeriksa jumlah record, duplikasi, distribusi kabupaten, lalu menyimpan dataset final dan metadata.
 
-Halaman yang digunakan:
-- https://id.wikipedia.org/wiki/Kabupaten_Manggarai_Barat
-- https://id.wikipedia.org/wiki/Kabupaten_Manggarai
-- https://id.wikipedia.org/wiki/Kabupaten_Manggarai_Timur
-Tahapan pengolahan data meliputi:
-1. Pengumpulan data dari Kementerian Pariwisata, OpenStreetMap, dan Wikipedia.
-2. Pemeriksaan struktur dan kelengkapan data.
-3. Pembersihan data dan penyeragaman nama wilayah.
-4. Ekstraksi informasi administratif.
-5. Penggabungan data berdasarkan kesesuaian wilayah.
-6. Pemeriksaan jumlah record dan data duplikat.
+## Hasil Dataset
+- Dataset utama OSM: **911 baris**.
+- Dataset final: **15 kolom**.
+- Distribusi record:
+  - Manggarai Barat: 669
+  - Manggarai: 84
+  - Manggarai Timur: 158
+- Data administrasi Wikipedia yang diekstrak: 34 kecamatan.
+- Kolom tambahan administratif: jumlah kecamatan, jumlah desa, dan jumlah kelurahan pada tingkat kabupaten.
+- Dataset Kementerian Pariwisata digunakan sebagai pembanding; tidak ada record yang cocok dengan tiga kabupaten Manggarai Raya.
 
-## Hasil utama
+**Dataset akhir:** `data/output/desa_wisata_manggarai_raya_terintegrasi.csv`
 
-- Dataset terintegrasi: **911 baris data dan 36 kolom** (berdasarkan `data/output/metadata.json`).
-- File hasil akhir: `data/output/desa_wisata_manggarai_raya_terintegrasi.csv`.
-- Data hasil pembersihan dan pengolahan tersedia di `data/processed/`.
-- Data mentah dan bukti sumber tersedia di `data/raw/`.
+**Metadata:** `data/output/metadata.json`
 
-## Struktur repository
-
-```text
+## Struktur Repository
+```
 .
-UTS-DAM/
 ├── data/
 │   ├── raw/
-│   │   ├── osm_overpass_manggarai_barat.json
-│   │   ├── osm_overpass_manggarai.json
-│   │   ├── osm_overpass_manggarai_timur.json
-│   │   ├── wikipedia_kab_manggarai_barat.html
-│   │   ├── wikipedia_kab_manggarai.html
-│   │   ├── wikipedia_kab_manggarai_timur.html
-│   │   └── robots_id_wikipedia.txt
-│   │
 │   ├── processed/
-│   │   ├── osm_manggarai_raya_bersih.csv
-│   │   └── wikipedia_kecamatan_manggarai_raya.csv
-│   │
 │   └── output/
-│       ├── osm_manggarai_raya_gabungan.json
 │       ├── desa_wisata_manggarai_raya_terintegrasi.csv
-│       ├── desa_wisata_manggarai_raya_terintegrasi.json
-│       ├── metadata.json
-│       └── laporan_dataset_manggarai_raya.html
-│
-└── docs/
-    ├── provenance.md
-    └── data_ethics_checklist.md```
+│       └── metadata.json
+├── docs/
+│   ├── provenance.md
+│   └── data_ethics_checklist.md
+├── README.md
+└── UTS_DAM_2501010326.ipynb
+```
 
+## Keterbatasan
+- OpenStreetMap merupakan peta kolaboratif; kelengkapan dan klasifikasi objek bergantung pada kontribusi pemetaan.
+- Data bounding box perlu ditinjau kembali untuk memastikan setiap entitas berada di batas kabupaten yang dimaksud.
+- Ringkasan administrasi berlaku pada tingkat kabupaten, bukan penentuan kecamatan setiap objek.
+- Ketiadaan record pada dataset Kementerian Pariwisata tidak dapat diartikan sebagai ketiadaan desa wisata di wilayah tersebut.
+
+## Cara Menjalankan
+Buka notebook `UTS_DAM_2501010326.ipynb` di Google Colab, hubungkan Google Drive jika diminta, lalu jalankan sel dari atas ke bawah. Periksa output aktual dan file yang dihasilkan sebelum pengumpulan.
