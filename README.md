@@ -50,16 +50,17 @@ Proyek ini mengakuisisi dan mengintegrasikan inventarisasi objek serta entitas y
 ```
 .
 ├── data/
-│   ├── raw/
-│   ├── processed/
-│   └── output/
-│       ├── desa_wisata_manggarai_raya_terintegrasi.csv
-│       └── metadata.json
-├── docs/
-│   ├── provenance.md
-│   └── data_ethics_checklist.md
+│   ├── raw/          # Data mentah hasil unduhan/API/scraping
+│   ├── processed/    # Data hasil pembersihan dan transformasi
+│   └── output/       # Dataset akhir dan metadata
+├── docs/             # Dokumentasi sumber dan etika data
+├── logs/             # Log proses akuisisi dan pengolahan
+├── notebooks/        # Notebook utama proyek
+│   └── UTS_DAM_2501010326.ipynb
+├── reports/          # Laporan, ringkasan, dan visualisasi
+├── src/              # Script Python pendukung
 ├── README.md
-└── UTS_DAM_2501010326.ipynb
+└── README_PERTEMUAN_09.md
 ```
 
 ## Keterbatasan
@@ -69,4 +70,4 @@ Proyek ini mengakuisisi dan mengintegrasikan inventarisasi objek serta entitas y
 - Ketiadaan record pada dataset Kementerian Pariwisata tidak dapat diartikan sebagai ketiadaan desa wisata di wilayah tersebut.
 
 ## Cara Menjalankan
-Buka notebook `UTS_DAM_2501010326.ipynb` di Google Colab, hubungkan Google Drive jika diminta, lalu jalankan sel dari atas ke bawah. Periksa output aktual dan file yang dihasilkan sebelum pengumpulan.
+Buka notebook `notebooks/UTS_DAM_2501010326.ipynb` di Google Colab, hubungkan Google Drive jika diminta, lalu jalankan sel dari atas ke bawah. Periksa output aktual dan file yang dihasilkan sebelum pengumpulan.
