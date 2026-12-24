@@ -54,13 +54,14 @@ INSERT INTO kategori (kategori_id, nama_kategori) VALUES
     (1, 'objek_wisata'),
     (2, 'wilayah');
 
--- Contoh seed kabupaten sesuai tiga nama kabupaten pada dataset.
--- Jumlah administrasi harus diisi dari tabel ringkasan administratif
--- hasil notebook, bukan ditebak.
--- INSERT INTO kabupaten
--- (kabupaten_id, nama_kabupaten, key_kab, jumlah_kecamatan_administratif,
---  jumlah_desa_administratif, jumlah_kelurahan_administratif)
--- VALUES (...);
+-- Data kabupaten diambil dari data/processed/ringkasan_administrasi_kabupaten.csv
+INSERT INTO kabupaten
+(kabupaten_id, nama_kabupaten, key_kab, jumlah_kecamatan_administratif,
+ jumlah_desa_administratif, jumlah_kelurahan_administratif)
+VALUES
+    (1, 'Manggarai Barat', 'manggarai barat', 12, 164, 5),
+    (2, 'Manggarai', 'manggarai', 12, 145, 26),
+    (3, 'Manggarai Timur', 'manggarai timur', 10, 159, 17);
 
 -- Verifikasi relasi:
 -- SELECT o.osm_id, o.nama, k.nama_kabupaten, c.nama_kategori
