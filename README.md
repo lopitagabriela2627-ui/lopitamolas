@@ -53,15 +53,27 @@ Proyek ini mengakuisisi dan mengintegrasikan inventarisasi objek serta entitas y
 │   ├── raw/          # Data mentah hasil unduhan/API/scraping
 │   ├── processed/    # Data hasil pembersihan dan transformasi
 │   └── output/       # Dataset akhir dan metadata
-├── docs/             # Dokumentasi sumber dan etika data
+├── docs/             # Dokumentasi sumber, etika data, dan ERD
+│   └── erd.md
+
 ├── logs/             # Log proses akuisisi dan pengolahan
 ├── notebooks/        # Notebook utama proyek
 │   └── UTS_DAM_2501010326.ipynb
 ├── reports/          # Laporan, ringkasan, dan visualisasi
-├── src/              # Script Python pendukung
+├── src/              # Script pendukung dan skema database
+│   └── schema.sql
+
 ├── README.md
 └── README_PERTEMUAN_09.md
 ```
+
+## Rancangan Database (ERD)
+ERD proyek tersedia pada `docs/erd.md`. Model relasional terdiri dari tiga tabel:
+- `kabupaten` dengan `kabupaten_id` sebagai Primary Key.
+- `kategori` dengan `kategori_id` sebagai Primary Key.
+- `objek` dengan `osm_id` sebagai Primary Key serta `kabupaten_id` dan `kategori_id` sebagai Foreign Key.
+
+DDL SQLite dan constraint tersedia pada `src/schema.sql`. Relasi satu-ke-banyak dibuat dari kabupaten ke objek dan kategori ke objek. Foreign key SQLite perlu diaktifkan dengan `PRAGMA foreign_keys = ON;` pada setiap koneksi.
 
 ## Keterbatasan
 - OpenStreetMap merupakan peta kolaboratif; kelengkapan dan klasifikasi objek bergantung pada kontribusi pemetaan.
